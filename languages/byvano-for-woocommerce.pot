@@ -1,0 +1,3476 @@
+# Copyright (C) 2026 Seztech Inc
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Byvano for WooCommerce 2.7.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/byvano-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-07T10:38:50+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: byvano-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: byvano-for-woocommerce.php
+msgid "Byvano for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: byvano-for-woocommerce.php
+msgid "https://byvano.com"
+msgstr ""
+
+#. Description of the plugin
+#: byvano-for-woocommerce.php
+msgid "Schedule social media posts from WordPress and show shoppable videos on your WooCommerce store, via the Byvano service."
+msgstr ""
+
+#. Author of the plugin
+#: byvano-for-woocommerce.php
+msgid "Seztech Inc"
+msgstr ""
+
+#. Author URI of the plugin
+#: byvano-for-woocommerce.php
+msgid "https://seztech.com"
+msgstr ""
+
+#: byvano-for-woocommerce.php:317
+msgid "Byvano for WooCommerce needs WooCommerce to be installed and active before you can tag products or show videos on product pages. Install or activate WooCommerce on the Plugins screen; this message then disappears."
+msgstr ""
+
+#: byvano-for-woocommerce.php:329
+msgid "This site shows shoppable videos served by Byvano (byvano.com). When a page contains a video widget, your browser requests the widget and its media from byvano.com, which receives your IP address, browser user agent and the address of the page you are viewing. If the store owner has enabled video analytics, the widget also reports video views, plays and product clicks to byvano.com. Videos hosted on YouTube, Instagram or TikTok are played through an embedded player from that service when you open them. Videos the store hosts elsewhere (for example on a video CDN) are loaded by your browser directly from that host."
+msgstr ""
+
+#: byvano-for-woocommerce.php:359
+msgid "Shop"
+msgstr ""
+
+#: byvano-for-woocommerce.php:360
+#: byvano-for-woocommerce.php:762
+msgid "View product"
+msgstr ""
+
+#: byvano-for-woocommerce.php:361
+msgid "Shop this video"
+msgstr ""
+
+#: byvano-for-woocommerce.php:362
+msgid "Play video"
+msgstr ""
+
+#: byvano-for-woocommerce.php:363
+msgid "Complete the look"
+msgstr ""
+
+#: byvano-for-woocommerce.php:364
+#: byvano-for-woocommerce.php:811
+#: byvano-for-woocommerce.php:1226
+#: byvano-for-woocommerce.php:1262
+#: byvano-for-woocommerce.php:1306
+#: byvano-for-woocommerce.php:1328
+#: byvano-for-woocommerce.php:1463
+#: includes/class-byvano-scheduler.php:813
+msgid "Close"
+msgstr ""
+
+#: byvano-for-woocommerce.php:365
+msgid "Previous video"
+msgstr ""
+
+#: byvano-for-woocommerce.php:366
+msgid "Next video"
+msgstr ""
+
+#: byvano-for-woocommerce.php:367
+msgid "Turn sound on"
+msgstr ""
+
+#: byvano-for-woocommerce.php:368
+msgid "Turn sound off"
+msgstr ""
+
+#: byvano-for-woocommerce.php:369
+msgid "Open player"
+msgstr ""
+
+#: byvano-for-woocommerce.php:414
+msgid "Dashboard"
+msgstr ""
+
+#: byvano-for-woocommerce.php:415
+#: byvano-for-woocommerce.php:922
+#: byvano-for-woocommerce.php:1041
+#: byvano-for-woocommerce.php:1043
+#: byvano-for-woocommerce.php:1673
+#: byvano-for-woocommerce.php:1685
+msgid "Settings"
+msgstr ""
+
+#: byvano-for-woocommerce.php:462
+#: includes/class-byvano-scheduler.php:925
+msgid "Your WordPress session has expired. Reload this page and try again."
+msgstr ""
+
+#: byvano-for-woocommerce.php:463
+msgid "Reload"
+msgstr ""
+
+#: byvano-for-woocommerce.php:464
+#: includes/class-byvano-scheduler.php:926
+msgid "Confirm"
+msgstr ""
+
+#: byvano-for-woocommerce.php:465
+#: byvano-for-woocommerce.php:1188
+msgid "Your imported videos stay in Byvano. You can reconnect this account anytime."
+msgstr ""
+
+#. translators: %s: network name.
+#: byvano-for-woocommerce.php:467
+#, php-format
+msgid "%s is also connected for publishing. Disconnecting it here removes its publishing accounts and their scheduled posts too. To stop only publishing or only one account, use the Disconnect button next to that account instead."
+msgstr ""
+
+#: byvano-for-woocommerce.php:468
+msgid "Disconnect everything"
+msgstr ""
+
+#: byvano-for-woocommerce.php:469
+msgid "Connect on byvano.com"
+msgstr ""
+
+#: byvano-for-woocommerce.php:470
+msgid "Schedule a post"
+msgstr ""
+
+#: byvano-for-woocommerce.php:471
+msgid "Write once, publish everywhere"
+msgstr ""
+
+#: byvano-for-woocommerce.php:472
+#: byvano-for-woocommerce.php:773
+#: byvano-for-woocommerce.php:891
+#: byvano-for-woocommerce.php:1084
+msgid "Scheduler"
+msgstr ""
+
+#: byvano-for-woocommerce.php:473
+msgid "Setup complete"
+msgstr ""
+
+#: byvano-for-woocommerce.php:474
+#: byvano-for-woocommerce.php:1037
+msgid "Menu"
+msgstr ""
+
+#: byvano-for-woocommerce.php:475
+#: includes/class-byvano-scheduler.php:808
+msgid "Network error. Please try again."
+msgstr ""
+
+#: byvano-for-woocommerce.php:476
+#: byvano-for-woocommerce.php:1147
+#: byvano-for-woocommerce.php:1176
+#: byvano-for-woocommerce.php:1378
+#: byvano-for-woocommerce.php:1402
+#: byvano-for-woocommerce.php:1433
+#: byvano-for-woocommerce.php:1849
+#: byvano-for-woocommerce.php:1863
+#: includes/class-byvano-scheduler.php:806
+#: includes/class-byvano-scheduler.php:1143
+msgid "Loading…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:477
+#: byvano-for-woocommerce.php:645
+#: includes/class-byvano-scheduler.php:811
+msgid "Saving…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:478
+msgid "Saved."
+msgstr ""
+
+#: byvano-for-woocommerce.php:479
+#: includes/class-byvano-scheduler.php:807
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: byvano-for-woocommerce.php:480
+#: includes/class-byvano-scheduler.php:809
+msgid "Retry"
+msgstr ""
+
+#: byvano-for-woocommerce.php:481
+msgid "Connected"
+msgstr ""
+
+#: byvano-for-woocommerce.php:482
+#: byvano-for-woocommerce.php:951
+msgid "Connect"
+msgstr ""
+
+#: byvano-for-woocommerce.php:483
+#: byvano-for-woocommerce.php:1191
+#: byvano-for-woocommerce.php:1797
+msgid "Disconnect"
+msgstr ""
+
+#. translators: %s: social network name, e.g. "Instagram".
+#: byvano-for-woocommerce.php:485
+#, php-format
+msgid "Disconnect %s? Imported videos are kept."
+msgstr ""
+
+#: byvano-for-woocommerce.php:486
+msgid "Disconnect this site from your Byvano account? Widgets stop showing until you reconnect. Your videos and widgets stay safe in your Byvano account."
+msgstr ""
+
+#: byvano-for-woocommerce.php:487
+msgid "Reset every Byvano setting on this site, including the API key and widget placements? This cannot be undone."
+msgstr ""
+
+#: byvano-for-woocommerce.php:488
+msgid "Delete this widget?"
+msgstr ""
+
+#: byvano-for-woocommerce.php:489
+msgid "No videos yet"
+msgstr ""
+
+#: byvano-for-woocommerce.php:490
+msgid "Connect a social account and import your videos."
+msgstr ""
+
+#: byvano-for-woocommerce.php:491
+#: byvano-for-woocommerce.php:619
+msgid "Connect account"
+msgstr ""
+
+#: byvano-for-woocommerce.php:492
+#: byvano-for-woocommerce.php:558
+msgid "views"
+msgstr ""
+
+#: byvano-for-woocommerce.php:493
+msgid "tags"
+msgstr ""
+
+#: byvano-for-woocommerce.php:494
+msgid "videos"
+msgstr ""
+
+#: byvano-for-woocommerce.php:495
+msgid "Selected"
+msgstr ""
+
+#: byvano-for-woocommerce.php:496
+msgid "Imported"
+msgstr ""
+
+#: byvano-for-woocommerce.php:497
+msgid "Importing…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:498
+#: byvano-for-woocommerce.php:705
+#: byvano-for-woocommerce.php:1347
+msgid "Import"
+msgstr ""
+
+#: byvano-for-woocommerce.php:499
+msgid "Limit reached"
+msgstr ""
+
+#: byvano-for-woocommerce.php:500
+msgid "Upgrade"
+msgstr ""
+
+#. translators: %s: plan name, e.g. "FREE".
+#: byvano-for-woocommerce.php:502
+#: byvano-for-woocommerce.php:640
+#, php-format
+msgid "You have reached your %s plan limit."
+msgstr ""
+
+#: byvano-for-woocommerce.php:503
+msgid "Searching…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:504
+msgid "No products found."
+msgstr ""
+
+#: byvano-for-woocommerce.php:505
+msgid "Search for products to tag them."
+msgstr ""
+
+#: byvano-for-woocommerce.php:506
+msgid "Please select a video first."
+msgstr ""
+
+#: byvano-for-woocommerce.php:507
+msgid "Copied!"
+msgstr ""
+
+#: byvano-for-woocommerce.php:508
+#: byvano-for-woocommerce.php:2021
+msgid "Please enter an API key."
+msgstr ""
+
+#: byvano-for-woocommerce.php:509
+msgid "Validating API key…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:510
+msgid "Connecting…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:511
+#: includes/class-byvano-scheduler.php:830
+msgid "Reconnect"
+msgstr ""
+
+#: byvano-for-woocommerce.php:512
+msgid "Testing…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:513
+msgid "Unlimited"
+msgstr ""
+
+#: byvano-for-woocommerce.php:514
+#: includes/class-byvano-diagnostics.php:181
+msgid "Never"
+msgstr ""
+
+#: byvano-for-woocommerce.php:515
+msgid "No log entries yet."
+msgstr ""
+
+#: byvano-for-woocommerce.php:516
+msgid "Please enter a widget name."
+msgstr ""
+
+#: byvano-for-woocommerce.php:517
+msgid "File too large. Maximum 100MB."
+msgstr ""
+
+#: byvano-for-woocommerce.php:518
+#: byvano-for-woocommerce.php:1246
+#: includes/class-byvano-scheduler.php:1016
+msgid "Uploading…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:519
+#: includes/class-byvano-scheduler.php:1017
+msgid "Upload complete."
+msgstr ""
+
+#: byvano-for-woocommerce.php:520
+#: includes/class-byvano-scheduler.php:537
+#: includes/class-byvano-scheduler.php:674
+#: includes/class-byvano-scheduler.php:1018
+msgid "Upload failed. Please try again."
+msgstr ""
+
+#: byvano-for-woocommerce.php:523
+#: byvano-for-woocommerce.php:1313
+#: byvano-for-woocommerce.php:1371
+#: includes/class-byvano-scheduler.php:820
+msgid "All"
+msgstr ""
+
+#: byvano-for-woocommerce.php:524
+#: byvano-for-woocommerce.php:1317
+msgid "Uploaded"
+msgstr ""
+
+#: byvano-for-woocommerce.php:525
+#: byvano-for-woocommerce.php:950
+#: byvano-for-woocommerce.php:1701
+msgid "Show"
+msgstr ""
+
+#: byvano-for-woocommerce.php:526
+msgid "Hide"
+msgstr ""
+
+#: byvano-for-woocommerce.php:527
+msgid "Create"
+msgstr ""
+
+#: byvano-for-woocommerce.php:528
+#: byvano-for-woocommerce.php:1531
+#: includes/class-byvano-scheduler.php:814
+msgid "Delete"
+msgstr ""
+
+#: byvano-for-woocommerce.php:529
+#: byvano-for-woocommerce.php:1805
+msgid "Reset"
+msgstr ""
+
+#: byvano-for-woocommerce.php:530
+#: byvano-for-woocommerce.php:1559
+#: includes/class-byvano-scheduler.php:821
+msgid "— None —"
+msgstr ""
+
+#: byvano-for-woocommerce.php:531
+msgid "Untitled"
+msgstr ""
+
+#: byvano-for-woocommerce.php:532
+msgid "Allow pop-ups for this site, then try connecting again."
+msgstr ""
+
+#. translators: %s: social network name, e.g. "YouTube".
+#: byvano-for-woocommerce.php:536
+#, php-format
+msgid "Import from %s"
+msgstr ""
+
+#: byvano-for-woocommerce.php:537
+msgid "Choose which videos to import."
+msgstr ""
+
+#. translators: %s: number of video slots left on the current plan.
+#: byvano-for-woocommerce.php:539
+#, php-format
+msgid "Choose which videos to import — up to %s left on your plan."
+msgstr ""
+
+#. translators: %s: social network name, e.g. "TikTok".
+#: byvano-for-woocommerce.php:541
+#, php-format
+msgid "No videos were found on your %s account."
+msgstr ""
+
+#: byvano-for-woocommerce.php:542
+msgid "No videos match your search."
+msgstr ""
+
+#: byvano-for-woocommerce.php:545
+msgid "Tagged products"
+msgstr ""
+
+#: byvano-for-woocommerce.php:546
+msgid "Create a widget to display videos on your store."
+msgstr ""
+
+#: byvano-for-woocommerce.php:549
+msgid "Impressions"
+msgstr ""
+
+#: byvano-for-woocommerce.php:550
+#: byvano-for-woocommerce.php:1627
+msgid "Plays"
+msgstr ""
+
+#: byvano-for-woocommerce.php:551
+msgid "Completions"
+msgstr ""
+
+#: byvano-for-woocommerce.php:552
+#: byvano-for-woocommerce.php:1635
+msgid "Tag clicks"
+msgstr ""
+
+#: byvano-for-woocommerce.php:553
+msgid "No activity recorded yet for this period."
+msgstr ""
+
+#: byvano-for-woocommerce.php:554
+msgid "Storefront analytics is switched off, so no new activity is being recorded."
+msgstr ""
+
+#: byvano-for-woocommerce.php:555
+msgid "Storefront analytics enabled."
+msgstr ""
+
+#. translators: %s: percentage change, e.g. "+12%".
+#: byvano-for-woocommerce.php:557
+#, php-format
+msgid "%s vs previous period"
+msgstr ""
+
+#: byvano-for-woocommerce.php:559
+msgid "plays"
+msgstr ""
+
+#: byvano-for-woocommerce.php:560
+msgid "clicks"
+msgstr ""
+
+#: byvano-for-woocommerce.php:563
+msgid "Active"
+msgstr ""
+
+#: byvano-for-woocommerce.php:564
+msgid "Free trial"
+msgstr ""
+
+#: byvano-for-woocommerce.php:565
+msgid "Past due"
+msgstr ""
+
+#: byvano-for-woocommerce.php:566
+#: includes/class-byvano-scheduler.php:841
+msgid "Canceled"
+msgstr ""
+
+#: byvano-for-woocommerce.php:567
+msgid "Incomplete"
+msgstr ""
+
+#: byvano-for-woocommerce.php:568
+msgid "Inactive"
+msgstr ""
+
+#: byvano-for-woocommerce.php:569
+msgid "mo"
+msgstr ""
+
+#: byvano-for-woocommerce.php:570
+#: byvano-for-woocommerce.php:691
+msgid "Free"
+msgstr ""
+
+#: byvano-for-woocommerce.php:571
+#: byvano-for-woocommerce.php:686
+msgid "Current plan"
+msgstr ""
+
+#: byvano-for-woocommerce.php:572
+msgid "Upgrade plan"
+msgstr ""
+
+#: byvano-for-woocommerce.php:573
+msgid "Manage subscription"
+msgstr ""
+
+#: byvano-for-woocommerce.php:574
+msgid "Subscription"
+msgstr ""
+
+#: byvano-for-woocommerce.php:575
+msgid "Billing status"
+msgstr ""
+
+#: byvano-for-woocommerce.php:576
+msgid "Payment status"
+msgstr ""
+
+#: byvano-for-woocommerce.php:577
+msgid "Up to date"
+msgstr ""
+
+#: byvano-for-woocommerce.php:578
+#: byvano-for-woocommerce.php:798
+#: byvano-for-woocommerce.php:1142
+msgid "Needs attention"
+msgstr ""
+
+#: byvano-for-woocommerce.php:579
+msgid "Trial ends"
+msgstr ""
+
+#: byvano-for-woocommerce.php:580
+msgid "Expires on"
+msgstr ""
+
+#: byvano-for-woocommerce.php:581
+msgid "Renews on"
+msgstr ""
+
+#: byvano-for-woocommerce.php:582
+msgid "No active subscription"
+msgstr ""
+
+#: byvano-for-woocommerce.php:583
+msgid "You are on the Free plan. Optional add-ons give you more accounts, posts and team seats."
+msgstr ""
+
+#: byvano-for-woocommerce.php:584
+msgid "Invoices and payment methods are managed in your Byvano account."
+msgstr ""
+
+#: byvano-for-woocommerce.php:585
+msgid "Current limits"
+msgstr ""
+
+#: byvano-for-woocommerce.php:586
+#: byvano-for-woocommerce.php:904
+#: byvano-for-woocommerce.php:1201
+#: byvano-for-woocommerce.php:1508
+#: includes/class-byvano-scheduler.php:1029
+msgid "Videos"
+msgstr ""
+
+#: byvano-for-woocommerce.php:587
+msgid "Social accounts"
+msgstr ""
+
+#: byvano-for-woocommerce.php:588
+msgid "Plan features"
+msgstr ""
+
+#: byvano-for-woocommerce.php:589
+msgid "Connected sites"
+msgstr ""
+
+#: byvano-for-woocommerce.php:590
+msgid "This store is connected via your API key."
+msgstr ""
+
+#: byvano-for-woocommerce.php:593
+#: byvano-for-woocommerce.php:1467
+msgid "Name"
+msgstr ""
+
+#: byvano-for-woocommerce.php:594
+msgid "Email"
+msgstr ""
+
+#: byvano-for-woocommerce.php:595
+msgid "Plan"
+msgstr ""
+
+#: byvano-for-woocommerce.php:596
+#: byvano-for-woocommerce.php:947
+#: byvano-for-woocommerce.php:1698
+msgid "API key"
+msgstr ""
+
+#: byvano-for-woocommerce.php:597
+msgid "Key name"
+msgstr ""
+
+#: byvano-for-woocommerce.php:598
+msgid "Key created"
+msgstr ""
+
+#: byvano-for-woocommerce.php:599
+msgid "This site"
+msgstr ""
+
+#: byvano-for-woocommerce.php:600
+msgid "Last sync"
+msgstr ""
+
+#: byvano-for-woocommerce.php:601
+#: includes/class-byvano-scheduler.php:831
+msgid "Open Byvano dashboard"
+msgstr ""
+
+#: byvano-for-woocommerce.php:602
+msgid "Result"
+msgstr ""
+
+#: byvano-for-woocommerce.php:603
+msgid "Round trip"
+msgstr ""
+
+#: byvano-for-woocommerce.php:604
+msgid "Endpoint"
+msgstr ""
+
+#: byvano-for-woocommerce.php:605
+#: includes/class-byvano-scheduler.php:1051
+msgid "Account"
+msgstr ""
+
+#: byvano-for-woocommerce.php:608
+msgid "Uploaded video"
+msgstr ""
+
+#: byvano-for-woocommerce.php:609
+msgid "YouTube video"
+msgstr ""
+
+#: byvano-for-woocommerce.php:610
+msgid "Instagram Reel"
+msgstr ""
+
+#: byvano-for-woocommerce.php:611
+#: includes/class-byvano-scheduler.php:887
+msgid "Video"
+msgstr ""
+
+#: byvano-for-woocommerce.php:614
+msgid "Plan limit exceeded"
+msgstr ""
+
+#. translators: %s: plan name, e.g. "FREE".
+#: byvano-for-woocommerce.php:616
+#, php-format
+msgid "Your %s plan allows"
+msgstr ""
+
+#: byvano-for-woocommerce.php:617
+msgid "and"
+msgstr ""
+
+#: byvano-for-woocommerce.php:618
+msgid "You currently have"
+msgstr ""
+
+#: byvano-for-woocommerce.php:620
+#: byvano-for-woocommerce.php:703
+#: byvano-for-woocommerce.php:1325
+msgid "Import videos"
+msgstr ""
+
+#: byvano-for-woocommerce.php:621
+msgid "Tag products"
+msgstr ""
+
+#: byvano-for-woocommerce.php:622
+#: byvano-for-woocommerce.php:675
+#: byvano-for-woocommerce.php:1447
+#: byvano-for-woocommerce.php:1462
+#: byvano-for-woocommerce.php:1518
+msgid "Create widget"
+msgstr ""
+
+#: byvano-for-woocommerce.php:623
+msgid "View tutorial"
+msgstr ""
+
+#. translators: %s: progress such as "3 / 5".
+#: byvano-for-woocommerce.php:625
+#, php-format
+msgid "%s complete"
+msgstr ""
+
+#. translators: %s: social account username.
+#: byvano-for-woocommerce.php:629
+#, php-format
+msgid "Connected as %s"
+msgstr ""
+
+#: byvano-for-woocommerce.php:630
+msgid "Connection was not completed."
+msgstr ""
+
+#. translators: %s: social network name.
+#: byvano-for-woocommerce.php:632
+#, php-format
+msgid "Disconnect %s?"
+msgstr ""
+
+#: byvano-for-woocommerce.php:633
+msgid "not connected"
+msgstr ""
+
+#. translators: %s: maximum number of videos on the current plan.
+#: byvano-for-woocommerce.php:637
+#, php-format
+msgid "Your current plan allows up to %s videos. Please upgrade to add more videos."
+msgstr ""
+
+#: byvano-for-woocommerce.php:638
+msgid "Please upgrade to add more videos."
+msgstr ""
+
+#: byvano-for-woocommerce.php:641
+msgid "Upgrade to import or upload more."
+msgstr ""
+
+#: byvano-for-woocommerce.php:642
+#: byvano-for-woocommerce.php:1225
+#: byvano-for-woocommerce.php:1251
+msgid "Upload video"
+msgstr ""
+
+#: byvano-for-woocommerce.php:643
+#: byvano-for-woocommerce.php:1190
+#: byvano-for-woocommerce.php:1252
+#: byvano-for-woocommerce.php:1282
+#: byvano-for-woocommerce.php:1346
+#: byvano-for-woocommerce.php:1519
+#: byvano-for-woocommerce.php:1530
+#: includes/class-byvano-scheduler.php:812
+msgid "Cancel"
+msgstr ""
+
+#: byvano-for-woocommerce.php:644
+msgid "Cancel upload"
+msgstr ""
+
+#: byvano-for-woocommerce.php:648
+#: byvano-for-woocommerce.php:1281
+msgid "Add video"
+msgstr ""
+
+#: byvano-for-woocommerce.php:649
+#: byvano-for-woocommerce.php:2928
+msgid "Video added."
+msgstr ""
+
+#: byvano-for-woocommerce.php:650
+#: byvano-for-woocommerce.php:2906
+msgid "Untitled video"
+msgstr ""
+
+#: byvano-for-woocommerce.php:651
+msgid "Paste the video URL."
+msgstr ""
+
+#: byvano-for-woocommerce.php:652
+#: byvano-for-woocommerce.php:2897
+msgid "Paste a full https:// link to an .mp4 or .m3u8 file."
+msgstr ""
+
+#: byvano-for-woocommerce.php:653
+msgid "The video URL must start with https://."
+msgstr ""
+
+#: byvano-for-woocommerce.php:654
+msgid "Paste a direct link to a video file (.mp4, .webm, .mov) or an HLS playlist (.m3u8)."
+msgstr ""
+
+#: byvano-for-woocommerce.php:655
+#: byvano-for-woocommerce.php:2902
+msgid "The thumbnail URL must start with https://."
+msgstr ""
+
+#: byvano-for-woocommerce.php:656
+msgid "This browser cannot preview this stream here. It still plays on your storefront where the browser supports HLS."
+msgstr ""
+
+#: byvano-for-woocommerce.php:659
+msgid "No published WooCommerce products found."
+msgstr ""
+
+#: byvano-for-woocommerce.php:660
+msgid "Click to tag"
+msgstr ""
+
+#: byvano-for-woocommerce.php:661
+msgid "Click to untag"
+msgstr ""
+
+#: byvano-for-woocommerce.php:662
+msgid "Load more products"
+msgstr ""
+
+#: byvano-for-woocommerce.php:665
+msgid "Copy"
+msgstr ""
+
+#: byvano-for-woocommerce.php:666
+msgid "Type"
+msgstr ""
+
+#: byvano-for-woocommerce.php:667
+msgid "Plan & billing"
+msgstr ""
+
+#. translators: %s: widget name.
+#: byvano-for-woocommerce.php:669
+#, php-format
+msgid "Show \"%s\" on the storefront"
+msgstr ""
+
+#: byvano-for-woocommerce.php:670
+#: byvano-for-woocommerce.php:1482
+msgid "Placement"
+msgstr ""
+
+#: byvano-for-woocommerce.php:671
+msgid "Shortcode"
+msgstr ""
+
+#. translators: %s: widget name.
+#: byvano-for-woocommerce.php:673
+#, php-format
+msgid "\"%s\" will stop showing on your store. This cannot be undone."
+msgstr ""
+
+#: byvano-for-woocommerce.php:674
+msgid "Select at least one video for this widget."
+msgstr ""
+
+#: byvano-for-woocommerce.php:678
+msgid "No analytics data yet"
+msgstr ""
+
+#: byvano-for-woocommerce.php:679
+msgid "Publish widgets on your store and drive traffic to your shoppable videos. Stats appear here once viewers interact."
+msgstr ""
+
+#: byvano-for-woocommerce.php:680
+msgid "No view data for this period"
+msgstr ""
+
+#: byvano-for-woocommerce.php:681
+msgid "No video performance data yet."
+msgstr ""
+
+#: byvano-for-woocommerce.php:682
+msgid "events"
+msgstr ""
+
+#: byvano-for-woocommerce.php:685
+msgid "Plans for WooCommerce stores are billed with Stripe on byvano.com."
+msgstr ""
+
+#: byvano-for-woocommerce.php:687
+msgid "Contact sales"
+msgstr ""
+
+#: byvano-for-woocommerce.php:688
+msgid "Upgrade with Stripe"
+msgstr ""
+
+#: byvano-for-woocommerce.php:689
+msgid "Change plan"
+msgstr ""
+
+#: byvano-for-woocommerce.php:690
+msgid "Manage billing on byvano.com"
+msgstr ""
+
+#: byvano-for-woocommerce.php:692
+msgid "Add-ons"
+msgstr ""
+
+#: byvano-for-woocommerce.php:693
+msgid "Enterprise"
+msgstr ""
+
+#: byvano-for-woocommerce.php:694
+msgid "Unlimited videos, 3 social accounts and 50 scheduled posts a month"
+msgstr ""
+
+#: byvano-for-woocommerce.php:695
+msgid "Unlimited posts and accounts, store connection, branding removal or team seats. Pick only what you need."
+msgstr ""
+
+#. translators: %s: date.
+#: byvano-for-woocommerce.php:697
+#, php-format
+msgid "Launch offer: every feature is free for your account until %s."
+msgstr ""
+
+#: byvano-for-woocommerce.php:698
+msgid "Custom integrations, dedicated manager"
+msgstr ""
+
+#: byvano-for-woocommerce.php:699
+#: includes/class-byvano-diagnostics.php:89
+msgid "Custom"
+msgstr ""
+
+#: byvano-for-woocommerce.php:700
+msgid "See pricing"
+msgstr ""
+
+#: byvano-for-woocommerce.php:704
+msgid "Publish posts"
+msgstr ""
+
+#: byvano-for-woocommerce.php:706
+msgid "Publish"
+msgstr ""
+
+#: byvano-for-woocommerce.php:707
+msgid "Not connected"
+msgstr ""
+
+#: byvano-for-woocommerce.php:708
+msgid "Add another"
+msgstr ""
+
+#: byvano-for-woocommerce.php:709
+msgid "Needs reconnect"
+msgstr ""
+
+#: byvano-for-woocommerce.php:710
+msgid "Default"
+msgstr ""
+
+#: byvano-for-woocommerce.php:711
+msgid "Make default"
+msgstr ""
+
+#: byvano-for-woocommerce.php:712
+msgid "Remove default"
+msgstr ""
+
+#. translators: %s: account name.
+#: byvano-for-woocommerce.php:714
+#, php-format
+msgid "Disconnect %s? Posts already published stay on the network; scheduled posts for this account will fail."
+msgstr ""
+
+#: byvano-for-woocommerce.php:715
+#: byvano-for-woocommerce.php:2516
+msgid "Account disconnected."
+msgstr ""
+
+#: byvano-for-woocommerce.php:716
+#: includes/class-byvano-scheduler.php:1060
+msgid "Default account updated."
+msgstr ""
+
+#: byvano-for-woocommerce.php:717
+msgid "Not available yet"
+msgstr ""
+
+#: byvano-for-woocommerce.php:718
+msgid "Connecting accounts from WordPress is not available yet. Connect this account in your Byvano dashboard, then come back and refresh."
+msgstr ""
+
+#: byvano-for-woocommerce.php:719
+msgid "Choose which of these to connect"
+msgstr ""
+
+#: byvano-for-woocommerce.php:720
+msgid "Connect selected"
+msgstr ""
+
+#: byvano-for-woocommerce.php:721
+msgid "Reconnect your Byvano account in Settings to manage publishing accounts."
+msgstr ""
+
+#: byvano-for-woocommerce.php:722
+msgid "Open Settings"
+msgstr ""
+
+#: byvano-for-woocommerce.php:725
+msgid "Edit profile on byvano.com"
+msgstr ""
+
+#: byvano-for-woocommerce.php:726
+msgid "A key is saved. Paste a new key to replace it, or leave this empty to re-check the saved key."
+msgstr ""
+
+#: byvano-for-woocommerce.php:729
+#: byvano-for-woocommerce.php:1300
+msgid "Rename"
+msgstr ""
+
+#: byvano-for-woocommerce.php:730
+#: byvano-for-woocommerce.php:2963
+msgid "Video renamed."
+msgstr ""
+
+#: byvano-for-woocommerce.php:731
+#: byvano-for-woocommerce.php:2951
+msgid "Please enter a title."
+msgstr ""
+
+#: byvano-for-woocommerce.php:732
+#: byvano-for-woocommerce.php:1305
+msgid "Delete video"
+msgstr ""
+
+#: byvano-for-woocommerce.php:733
+msgid "Click again to delete permanently"
+msgstr ""
+
+#: byvano-for-woocommerce.php:734
+msgid "Deleting…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:735
+#: includes/class-byvano-scheduler.php:835
+msgid "Draft"
+msgstr ""
+
+#: byvano-for-woocommerce.php:736
+#: includes/class-byvano-scheduler.php:839
+#: includes/class-byvano-scheduler.php:1038
+#: includes/class-byvano-scheduler.php:1052
+msgid "Published"
+msgstr ""
+
+#: byvano-for-woocommerce.php:739
+#: includes/class-byvano-scheduler.php:815
+msgid "Edit"
+msgstr ""
+
+#: byvano-for-woocommerce.php:740
+msgid "Edit widget"
+msgstr ""
+
+#: byvano-for-woocommerce.php:741
+msgid "Save changes"
+msgstr ""
+
+#: byvano-for-woocommerce.php:742
+msgid "Move up"
+msgstr ""
+
+#: byvano-for-woocommerce.php:743
+msgid "Move down"
+msgstr ""
+
+#: byvano-for-woocommerce.php:744
+#: includes/class-byvano-scheduler.php:816
+msgid "Remove"
+msgstr ""
+
+#: byvano-for-woocommerce.php:745
+msgid "No videos selected yet. Pick videos from the list; they play in this order."
+msgstr ""
+
+#: byvano-for-woocommerce.php:746
+#: byvano-for-woocommerce.php:859
+#: byvano-for-woocommerce.php:1474
+msgid "Carousel"
+msgstr ""
+
+#: byvano-for-woocommerce.php:747
+#: byvano-for-woocommerce.php:861
+#: byvano-for-woocommerce.php:1475
+msgid "Stories"
+msgstr ""
+
+#: byvano-for-woocommerce.php:748
+#: byvano-for-woocommerce.php:860
+#: byvano-for-woocommerce.php:1476
+msgid "Grid"
+msgstr ""
+
+#: byvano-for-woocommerce.php:749
+#: byvano-for-woocommerce.php:862
+#: byvano-for-woocommerce.php:1477
+msgid "Floating"
+msgstr ""
+
+#: byvano-for-woocommerce.php:750
+#: byvano-for-woocommerce.php:863
+#: byvano-for-woocommerce.php:1478
+msgid "Inline"
+msgstr ""
+
+#: byvano-for-woocommerce.php:751
+#: byvano-for-woocommerce.php:843
+#: byvano-for-woocommerce.php:1484
+msgid "Homepage"
+msgstr ""
+
+#: byvano-for-woocommerce.php:752
+#: byvano-for-woocommerce.php:1485
+msgid "Product page"
+msgstr ""
+
+#: byvano-for-woocommerce.php:753
+#: byvano-for-woocommerce.php:1486
+msgid "Shop / category"
+msgstr ""
+
+#: byvano-for-woocommerce.php:754
+#: byvano-for-woocommerce.php:1487
+msgid "Custom embed"
+msgstr ""
+
+#: byvano-for-woocommerce.php:757
+msgid "SKU"
+msgstr ""
+
+#: byvano-for-woocommerce.php:758
+msgid "Not in any video"
+msgstr ""
+
+#. translators: %s: number of videos.
+#: byvano-for-woocommerce.php:760
+#, php-format
+msgid "In %s video(s)"
+msgstr ""
+
+#: byvano-for-woocommerce.php:761
+msgid "Tag in a video"
+msgstr ""
+
+#: byvano-for-woocommerce.php:763
+#: includes/class-byvano-scheduler.php:817
+msgid "Previous"
+msgstr ""
+
+#: byvano-for-woocommerce.php:764
+#: includes/class-byvano-scheduler.php:818
+msgid "Next"
+msgstr ""
+
+#. translators: 1: current page number, 2: total number of pages.
+#: byvano-for-woocommerce.php:766
+#: includes/class-byvano-scheduler.php:825
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr ""
+
+#: byvano-for-woocommerce.php:767
+msgid "Tagged-video counts could not be loaded right now."
+msgstr ""
+
+#. translators: %s: number of products.
+#: byvano-for-woocommerce.php:769
+#, php-format
+msgid "%s products"
+msgstr ""
+
+#: byvano-for-woocommerce.php:772
+#: byvano-for-woocommerce.php:887
+#: byvano-for-woocommerce.php:1039
+#: byvano-for-woocommerce.php:1059
+msgid "Home"
+msgstr ""
+
+#: byvano-for-woocommerce.php:774
+msgid "Both"
+msgstr ""
+
+#: byvano-for-woocommerce.php:775
+#: byvano-for-woocommerce.php:901
+#: byvano-for-woocommerce.php:1113
+msgid "Video commerce"
+msgstr ""
+
+#: byvano-for-woocommerce.php:776
+msgid "Guide"
+msgstr ""
+
+#. translators: 1: number of finished setup steps, 2: total number of steps.
+#: byvano-for-woocommerce.php:778
+#, php-format
+msgid "%1$s of %2$s done"
+msgstr ""
+
+#: byvano-for-woocommerce.php:779
+msgid "Instagram, Facebook, YouTube"
+msgstr ""
+
+#: byvano-for-woocommerce.php:780
+msgid "Reels, Shorts or an upload"
+msgstr ""
+
+#: byvano-for-woocommerce.php:781
+msgid "Make a video shoppable"
+msgstr ""
+
+#: byvano-for-woocommerce.php:782
+#: byvano-for-woocommerce.php:1468
+msgid "Homepage carousel"
+msgstr ""
+
+#: byvano-for-woocommerce.php:783
+msgid "Guides and shortcode help"
+msgstr ""
+
+#. translators: %s: number of connected social accounts.
+#: byvano-for-woocommerce.php:785
+#, php-format
+msgid "%s connected accounts"
+msgstr ""
+
+#. translators: %s: number of live widgets.
+#: byvano-for-woocommerce.php:787
+#, php-format
+msgid "Widgets live: %s"
+msgstr ""
+
+#: byvano-for-woocommerce.php:788
+msgid "No widget live"
+msgstr ""
+
+#: byvano-for-woocommerce.php:789
+msgid "Open Analytics to load video performance for the selected period."
+msgstr ""
+
+#: byvano-for-woocommerce.php:790
+msgid "Open analytics"
+msgstr ""
+
+#: byvano-for-woocommerce.php:791
+msgid "Live"
+msgstr ""
+
+#: byvano-for-woocommerce.php:792
+msgid "Hidden"
+msgstr ""
+
+#: byvano-for-woocommerce.php:793
+msgid "No tags"
+msgstr ""
+
+#. translators: %s: number of tagged products.
+#: byvano-for-woocommerce.php:795
+#, php-format
+msgid "%s tagged"
+msgstr ""
+
+#: byvano-for-woocommerce.php:796
+msgid "Video import"
+msgstr ""
+
+#: byvano-for-woocommerce.php:797
+#: includes/class-byvano-scheduler.php:838
+msgid "Publishing"
+msgstr ""
+
+#: byvano-for-woocommerce.php:799
+msgid "Add an account"
+msgstr ""
+
+#: byvano-for-woocommerce.php:800
+msgid "Another Page, profile or channel on any network"
+msgstr ""
+
+#: byvano-for-woocommerce.php:801
+msgid "Connect another network"
+msgstr ""
+
+#: byvano-for-woocommerce.php:802
+msgid "Networks"
+msgstr ""
+
+#: byvano-for-woocommerce.php:803
+msgid "Connect for import"
+msgstr ""
+
+#: byvano-for-woocommerce.php:804
+msgid "Connect for publishing"
+msgstr ""
+
+#. translators: 1: number of connected networks, 2: total number of networks.
+#: byvano-for-woocommerce.php:806
+#, php-format
+msgid "%1$s of %2$s networks connected"
+msgstr ""
+
+#: byvano-for-woocommerce.php:807
+msgid "Copy shortcode"
+msgstr ""
+
+#. translators: %s: number of videos in a widget.
+#: byvano-for-woocommerce.php:809
+#, php-format
+msgid "%s videos"
+msgstr ""
+
+#: byvano-for-woocommerce.php:810
+msgid "No videos in this widget."
+msgstr ""
+
+#: byvano-for-woocommerce.php:812
+msgid "All healthy"
+msgstr ""
+
+#. translators: %s: number of days.
+#: byvano-for-woocommerce.php:814
+#, php-format
+msgid "last %s days"
+msgstr ""
+
+#: byvano-for-woocommerce.php:848
+msgid "Product pages"
+msgstr ""
+
+#: byvano-for-woocommerce.php:853
+msgid "Shop and category pages"
+msgstr ""
+
+#. translators: %s: storefront location, e.g. "Homepage".
+#: byvano-for-woocommerce.php:868
+#, php-format
+msgid "Widget for: %s"
+msgstr ""
+
+#. translators: %s: storefront location, e.g. "Homepage".
+#: byvano-for-woocommerce.php:870
+#, php-format
+msgid "Layout for: %s"
+msgstr ""
+
+#: byvano-for-woocommerce.php:874
+msgid "Your account"
+msgstr ""
+
+#: byvano-for-woocommerce.php:894
+#: includes/class-byvano-scheduler.php:1037
+#: includes/class-byvano-scheduler.php:1073
+#: includes/class-byvano-scheduler.php:1123
+msgid "Posts"
+msgstr ""
+
+#: byvano-for-woocommerce.php:895
+#: includes/class-byvano-scheduler.php:1074
+msgid "Calendar"
+msgstr ""
+
+#: byvano-for-woocommerce.php:896
+#: includes/class-byvano-scheduler.php:1013
+#: includes/class-byvano-scheduler.php:1076
+msgid "Media library"
+msgstr ""
+
+#: byvano-for-woocommerce.php:897
+#: includes/class-byvano-scheduler.php:981
+msgid "Bulk import"
+msgstr ""
+
+#: byvano-for-woocommerce.php:905
+#: byvano-for-woocommerce.php:1362
+msgid "Product tagging"
+msgstr ""
+
+#: byvano-for-woocommerce.php:906
+#: byvano-for-woocommerce.php:1443
+msgid "Widgets"
+msgstr ""
+
+#: byvano-for-woocommerce.php:907
+#: byvano-for-woocommerce.php:1414
+msgid "Products"
+msgstr ""
+
+#: byvano-for-woocommerce.php:911
+msgid "Insights"
+msgstr ""
+
+#: byvano-for-woocommerce.php:914
+#: byvano-for-woocommerce.php:1584
+msgid "Analytics"
+msgstr ""
+
+#: byvano-for-woocommerce.php:918
+#: includes/class-byvano-scheduler.php:1063
+msgid "Workspace"
+msgstr ""
+
+#: byvano-for-woocommerce.php:921
+#: byvano-for-woocommerce.php:1163
+msgid "Connections"
+msgstr ""
+
+#: byvano-for-woocommerce.php:928
+msgid "General"
+msgstr ""
+
+#: byvano-for-woocommerce.php:929
+msgid "Plan &amp; billing"
+msgstr ""
+
+#: byvano-for-woocommerce.php:930
+#: byvano-for-woocommerce.php:1831
+msgid "Diagnostics"
+msgstr ""
+
+#: byvano-for-woocommerce.php:931
+msgid "Help"
+msgstr ""
+
+#: byvano-for-woocommerce.php:932
+msgid "Demo store"
+msgstr ""
+
+#: byvano-for-woocommerce.php:944
+msgid "Welcome to Byvano"
+msgstr ""
+
+#: byvano-for-woocommerce.php:945
+msgid "Connect your Byvano account to schedule social media posts from WordPress and show shoppable videos on your store."
+msgstr ""
+
+#. translators: %s: link to the Byvano dashboard.
+#: byvano-for-woocommerce.php:959
+#, php-format
+msgid "Create an API key in your %s."
+msgstr ""
+
+#: byvano-for-woocommerce.php:960
+#: byvano-for-woocommerce.php:1709
+msgid "Byvano dashboard"
+msgstr ""
+
+#. translators: %s: link to the Byvano sign-up page.
+#: byvano-for-woocommerce.php:968
+#, php-format
+msgid "No account yet? %s"
+msgstr ""
+
+#: byvano-for-woocommerce.php:969
+msgid "Create a free Byvano account"
+msgstr ""
+
+#: byvano-for-woocommerce.php:993
+msgid "Byvano"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1016
+msgid "Help &amp; guides"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1039
+msgid "Breadcrumb"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1047
+msgid "Create post"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1060
+msgid "Your scheduled posts and your shoppable videos at a glance."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1063
+msgid "Setup guide"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1071
+msgid "Finish setting up"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1085
+msgid "Plan it once, post everywhere"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1092
+msgid "Scheduled posts"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1096
+msgid "Published this week"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1100
+msgid "Accounts needing reconnect"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1104
+msgid "Open calendar"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1105
+#: includes/class-byvano-scheduler.php:845
+#: includes/class-byvano-scheduler.php:1075
+msgid "New post"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1114
+msgid "Shoppable videos on your store"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1121
+msgid "Total videos"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1125
+msgid "Products tagged"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1129
+msgid "Active widgets"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1133
+msgid "Connected accounts"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1134
+msgid "Video analytics"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1152
+msgid "Top shoppable videos"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1164
+msgid "Connect each network once to import videos and publish posts."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1167
+#: byvano-for-woocommerce.php:1819
+#: byvano-for-woocommerce.php:1857
+msgid "Refresh"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1181
+msgid "Connect opens a secure sign-in window on the social network. Byvano stores the connection; this site never sees your social password."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1202
+msgid "Import from social accounts or upload directly."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1205
+#: includes/class-byvano-scheduler.php:1015
+msgid "Upload"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1206
+msgid "Add by URL"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1208
+msgid "Import from…"
+msgstr ""
+
+#. translators: %s: maximum upload size, e.g. "64 MB".
+#: byvano-for-woocommerce.php:1234
+#, php-format
+msgid "MP4 or WebM &mdash; up to %s"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1240
+msgid "Choose file"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1261
+msgid "Add video by URL"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1265
+msgid "Use a video you already host (Bunny Stream, your CDN or storage). It plays straight from your host; nothing is uploaded."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1267
+msgid "Video URL"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1269
+msgid "A direct .mp4, .webm or .mov file, or an HLS playlist (.m3u8). For Bunny Stream, copy the “HLS Playlist URL”; its thumbnail is added automatically."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1272
+#: byvano-for-woocommerce.php:1297
+msgid "Title"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1276
+msgid "Thumbnail URL (optional)"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1331
+msgid "Search by title…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1333
+msgid "Newest"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1334
+msgid "Oldest"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1335
+msgid "Most viewed"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1337
+msgid "Select all"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1338
+msgid "Deselect all"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1341
+#: byvano-for-woocommerce.php:1354
+msgid "Loading videos…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1363
+msgid "Tag WooCommerce products onto your videos to make them shoppable."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1375
+msgid "Up"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1386
+msgid "Select a video to start tagging products"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1393
+#: byvano-for-woocommerce.php:1425
+msgid "By title"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1394
+#: byvano-for-woocommerce.php:1426
+msgid "By SKU"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1397
+#: byvano-for-woocommerce.php:1422
+msgid "Search WooCommerce products"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1398
+#: byvano-for-woocommerce.php:1423
+msgid "Search products…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1399
+#: byvano-for-woocommerce.php:1428
+msgid "Search"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1415
+msgid "Your WooCommerce catalogue and how many videos each product is tagged in."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1444
+msgid "Create video widgets and add them to your store."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1455
+msgid "Loading widgets…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1472
+#: byvano-for-woocommerce.php:1553
+msgid "Layout"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1492
+msgid "Playback"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1494
+msgid "Pop-up player — preview on hover, click to open"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1495
+msgid "Play in the carousel — autoplay muted, tap for sound"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1497
+msgid "“Play in the carousel” works for Carousel, Grid and Inline layouts: videos play muted while they are on screen, pause when they scroll away, and shoppers turn the sound on without leaving the page. YouTube and TikTok videos always open in the pop-up player."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1499
+msgid "Homepage, product page and shop / category widgets are shown in the matching slot under “Widget placements” (a new widget fills its slot automatically when the slot is empty). Custom embed widgets are shown only where you add the shortcode."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1503
+msgid "Active — show this widget on the storefront"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1512
+msgid "Playback order"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1527
+msgid "Delete widget?"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1538
+msgid "Widget placements"
+msgstr ""
+
+#. translators: %s: the shortcode example, wrapped in code tags.
+#: byvano-for-woocommerce.php:1543
+#, php-format
+msgid "Choose which widgets appear on different pages. You can also place one anywhere with the %s shortcode."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1551
+msgid "Location"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1552
+msgid "Widget"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1570
+msgid "Save placements"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1585
+msgid "Track shoppable video performance."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1589
+#: includes/class-byvano-scheduler.php:1034
+msgid "7 days"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1590
+#: includes/class-byvano-scheduler.php:1035
+msgid "30 days"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1591
+#: includes/class-byvano-scheduler.php:1036
+msgid "90 days"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1598
+msgid "Storefront analytics is off"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1599
+msgid "When you enable it, the video widget sends view, play and product-click events from your visitors’ browsers to byvano.com, which records each visitor’s IP address, browser user agent and the page they came from."
+msgstr ""
+
+#. translators: 1: link to the Byvano privacy policy, 2: link to the Byvano terms.
+#: byvano-for-woocommerce.php:1604
+#, php-format
+msgid "See the Byvano %1$s and %2$s. You can switch this off again at any time in Settings."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1605
+msgid "Privacy Policy"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1606
+msgid "Terms of Service"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1611
+msgid "Enable storefront analytics"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1619
+msgid "Total views"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1643
+msgid "Click rate"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1653
+msgid "Views over time"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1657
+msgid "Engagement funnel"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1663
+msgid "Top videos"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1686
+msgid "Connection, environment and maintenance options for this site."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1689
+msgid "Byvano account"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1691
+msgid "Loading account…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1696
+msgid "API connection"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1702
+msgid "Save &amp; reconnect"
+msgstr ""
+
+#. translators: %s: link to the Byvano dashboard.
+#: byvano-for-woocommerce.php:1708
+#, php-format
+msgid "Create or revoke keys in your %s."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1713
+msgid "The saved key is never shown in full. Paste a new key to replace it, or leave the field empty to re-check the saved key."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1722
+msgid "Storefront and privacy"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1727
+msgid "Collect storefront video analytics"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1729
+msgid "When on, the video widget sends view, play and product-click events from your visitors’ browsers to byvano.com, which records the visitor’s IP address, browser user agent and referring page. Off by default."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1732
+#: includes/class-byvano-scheduler.php:810
+msgid "Save"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1739
+msgid "Your data"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1740
+msgid "Your videos, tags, widgets, scheduled posts and media live in your Byvano account, not in WordPress. You can download a copy or delete the account from byvano.com."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1742
+msgid "Export my data on byvano.com"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1747
+msgid "Advanced"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1750
+msgid "Environment"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1752
+msgid "Production (byvano.com)"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1753
+msgid "Custom endpoint"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1755
+msgid "Only change this if Byvano support asked you to point the plugin at a different endpoint. Your API key is sent to this address, so it must be an https:// address on byvano.com."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1758
+msgid "API URL"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1760
+msgid "Leave empty to fall back to the production endpoint."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1763
+msgid "Cache lifetime (seconds)"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1765
+msgid "How long list responses are cached locally. Set to 0 to disable caching."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1770
+msgid "Debug mode — record every API call in the log"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1774
+msgid "Save settings"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1781
+msgid "Maintenance"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1786
+#: byvano-for-woocommerce.php:1789
+msgid "Clear cache"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1787
+msgid "Discard locally cached API responses and reload fresh data."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1794
+msgid "Disconnect account"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1795
+msgid "Unlink this site from Byvano. Your videos and widgets stay in your Byvano account."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1802
+msgid "Reset plugin"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1803
+msgid "Erase all Byvano settings on this site, including widget placements."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1815
+msgid "Billing and plan"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1816
+msgid "Your current plan, limits and subscription status."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1823
+msgid "Loading billing details…"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1832
+msgid "Environment checks, connectivity test and activity log."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1835
+msgid "Run API test"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1840
+msgid "Connectivity"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1842
+msgid "Run the API test to check that this site can reach Byvano and that the API key is valid."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1847
+msgid "System report"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1855
+msgid "Activity log"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1858
+msgid "Clear log"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1861
+msgid "Errors are always recorded. Turn on debug mode in Settings to log every API call. API keys are never written to this log."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1870
+msgid "Help &amp; support"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1871
+msgid "Guides, shortcode reference and how to reach a human."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1876
+msgid "Documentation"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1877
+msgid "Setup guides, widget types and product tagging walkthroughs."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1881
+msgid "FAQ"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1882
+msgid "Answers to the questions merchants ask most often."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1886
+msgid "Contact support"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1891
+msgid "Plans &amp; pricing"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1892
+msgid "Compare limits and features across Byvano plans."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1896
+msgid "Privacy policy"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1897
+msgid "What data Byvano stores and how it is handled."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1901
+msgid "Terms of service"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1902
+msgid "The agreement that covers your Byvano account."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1907
+msgid "Shortcode reference"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1908
+msgid "Drop a widget anywhere in a post, page or block editor:"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1910
+msgid "Optional attributes:"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1912
+msgid "carousel, grid, stories, floating or inline. Defaults to carousel."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1914
+msgid "Copy a ready-made shortcode from the Widgets tab."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1918
+msgid "Troubleshooting"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1920
+msgid "Videos are not showing on the storefront."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1920
+msgid "Check that a widget is selected for that placement in the Widgets tab and that the widget has videos attached."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1921
+msgid "“Invalid API key”."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1921
+msgid "Generate a fresh key in your Byvano dashboard, then paste it into Settings and press Save &amp; reconnect."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1922
+msgid "Import shows no videos."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1922
+msgid "The social account may need reconnecting. Open the Connect tab and link it again."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1923
+msgid "Stale numbers."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1923
+msgid "Press Clear cache in Settings, then reload the page."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1930
+msgid "Live demo store"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1931
+msgid "See how Byvano shoppable videos look and work on a WooCommerce storefront."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1939
+msgid "Byvano video carousel on the Terrain Supply Co. demo store"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1943
+msgid "Terrain Supply Co. — WooCommerce demo store"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1944
+msgid "A demo WooCommerce store with a Byvano video carousel on the shop page. Open a video, see the tagged product and follow the Shop button."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1946
+msgid "Launch demo store"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1947
+msgid "View demo landing page"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1955
+msgid "Video carousel"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1956
+msgid "Scrollable carousel with Reels and Shorts embedded on the homepage."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1960
+msgid "Product tags"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1961
+msgid "Tagged products with name, price and a link straight to the product."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1965
+msgid "Full-screen player"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1966
+msgid "Full-screen player with previous / next navigation and the tagged products listed under the video."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1970
+msgid "Shop from the video"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1971
+msgid "Shoppers open a tagged product straight from the video overlay."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1975
+msgid "Multi-platform"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1976
+msgid "Videos from Instagram, YouTube and TikTok in one unified widget."
+msgstr ""
+
+#: byvano-for-woocommerce.php:1980
+msgid "Multiple layouts"
+msgstr ""
+
+#: byvano-for-woocommerce.php:1981
+msgid "Carousel, grid, stories circles, inline or a floating bubble."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2007
+#: byvano-for-woocommerce.php:2063
+#: byvano-for-woocommerce.php:2110
+#: byvano-for-woocommerce.php:2144
+#: byvano-for-woocommerce.php:2198
+#: byvano-for-woocommerce.php:2223
+#: byvano-for-woocommerce.php:2247
+#: byvano-for-woocommerce.php:2266
+#: byvano-for-woocommerce.php:2284
+#: byvano-for-woocommerce.php:2323
+#: byvano-for-woocommerce.php:2339
+#: byvano-for-woocommerce.php:2360
+#: byvano-for-woocommerce.php:2375
+#: byvano-for-woocommerce.php:2488
+#: byvano-for-woocommerce.php:2504
+#: byvano-for-woocommerce.php:2526
+#: byvano-for-woocommerce.php:2588
+#: byvano-for-woocommerce.php:2648
+#: byvano-for-woocommerce.php:2673
+#: byvano-for-woocommerce.php:2889
+#: byvano-for-woocommerce.php:2940
+#: byvano-for-woocommerce.php:2971
+#: byvano-for-woocommerce.php:3001
+#: byvano-for-woocommerce.php:3022
+#: byvano-for-woocommerce.php:3061
+#: byvano-for-woocommerce.php:3083
+#: byvano-for-woocommerce.php:3141
+#: byvano-for-woocommerce.php:3210
+#: byvano-for-woocommerce.php:3234
+#: byvano-for-woocommerce.php:3298
+#: byvano-for-woocommerce.php:3330
+#: byvano-for-woocommerce.php:3419
+#: byvano-for-woocommerce.php:3439
+#: byvano-for-woocommerce.php:3540
+#: byvano-for-woocommerce.php:3609
+#: byvano-for-woocommerce.php:3685
+#: includes/class-byvano-scheduler.php:281
+#: includes/class-byvano-scheduler.php:487
+#: includes/class-byvano-scheduler.php:632
+#: includes/class-byvano-scheduler.php:749
+msgid "Insufficient permissions."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2051
+msgid "Connected successfully."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2116
+#: byvano-for-woocommerce.php:2592
+#: byvano-for-woocommerce.php:2652
+#: byvano-for-woocommerce.php:3691
+msgid "Unsupported platform."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2131
+msgid "Byvano did not return a sign-in URL. Please try again."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2161
+msgid "That API URL does not look valid. Use a full https:// address."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2162
+msgid "That API URL is not allowed. Use an https:// address on byvano.com."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2182
+#: byvano-for-woocommerce.php:2211
+msgid "Settings saved."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2237
+msgid "This site is no longer connected to Byvano."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2256
+msgid "Byvano settings have been reset."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2272
+msgid "Cache cleared."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2288
+msgid "Add your API key first, then run the test."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2308
+msgid "Connection healthy."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2365
+msgid "Log cleared."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2392
+msgid "Placements saved."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2508
+msgid "Missing connection ID."
+msgstr ""
+
+#. translators: %d: number of videos imported.
+#: byvano-for-woocommerce.php:2612
+#, php-format
+msgid "Imported %d video."
+msgid_plural "Imported %d videos."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of videos that were already imported.
+#: byvano-for-woocommerce.php:2619
+#, php-format
+msgid "%d was already imported and has been refreshed."
+msgid_plural "%d were already imported and have been refreshed."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of videos the network did not make available.
+#: byvano-for-woocommerce.php:2627
+#, php-format
+msgid "%d could not be imported because the network did not provide its video file."
+msgid_plural "%d could not be imported because the network did not provide their video files."
+msgstr[0] ""
+msgstr[1] ""
+
+#: byvano-for-woocommerce.php:2677
+#: byvano-for-woocommerce.php:2683
+#: byvano-for-woocommerce.php:2822
+#: includes/class-byvano-scheduler.php:508
+msgid "No file provided."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2726
+#: byvano-for-woocommerce.php:2785
+msgid "Upload failed."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2735
+msgid "Invalid file type. Only MP4 and WebM are allowed."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2742
+msgid "The uploaded file was empty."
+msgstr ""
+
+#. translators: %s: error message returned by the HTTP request.
+#: byvano-for-woocommerce.php:2773
+#: includes/class-byvano-scheduler.php:603
+#: includes/class-byvano-scheduler.php:711
+#, php-format
+msgid "Upload failed: %s"
+msgstr ""
+
+#: byvano-for-woocommerce.php:2796
+msgid "The video uploaded but Byvano did not confirm the new record. Reload the Videos tab to check before trying again."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2803
+msgid "Video uploaded successfully."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2820
+msgid "The file was only partially uploaded. Please try again."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2824
+msgid "The server could not store the uploaded file. Please try again."
+msgstr ""
+
+#. translators: %s: maximum upload size, e.g. "64 MB".
+#: byvano-for-woocommerce.php:2837
+#, php-format
+msgid "File too large. This site accepts videos up to %s."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2947
+#: byvano-for-woocommerce.php:2977
+#: byvano-for-woocommerce.php:3005
+msgid "Missing video ID."
+msgstr ""
+
+#: byvano-for-woocommerce.php:2991
+msgid "Video deleted."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3033
+msgid "Missing video or product ID."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3065
+msgid "Missing tag ID."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3073
+msgid "Tag removed."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3152
+#: byvano-for-woocommerce.php:3250
+msgid "Widget name is required."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3162
+#: byvano-for-woocommerce.php:3258
+msgid "Unknown widget placement."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3199
+msgid "Widget created."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3215
+#: byvano-for-woocommerce.php:3241
+#: byvano-for-woocommerce.php:3303
+msgid "Missing widget ID."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3254
+msgid "Unknown widget type."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3287
+msgid "Widget updated."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3320
+msgid "Widget deleted."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3443
+msgid "WooCommerce is not active, so there are no products to search."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3544
+msgid "WooCommerce is not active, so there are no products to list."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3859
+msgid "Shop our videos"
+msgstr ""
+
+#: byvano-for-woocommerce.php:3888
+msgid "Byvano: add a widget ID to this shortcode, for example [byvano_video widget=\"123\"]."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3896
+msgid "Byvano: connect your account in the Byvano settings before using this shortcode."
+msgstr ""
+
+#: byvano-for-woocommerce.php:3943
+#: includes/class-byvano-scheduler.php:306
+#: includes/class-byvano-scheduler.php:499
+#: includes/class-byvano-scheduler.php:644
+msgid "No API key is saved for this site yet."
+msgstr ""
+
+#. translators: %s: underlying connection error.
+#: byvano-for-woocommerce.php:3993
+#: includes/class-byvano-scheduler.php:390
+#, php-format
+msgid "Could not reach Byvano: %s"
+msgstr ""
+
+#: byvano-for-woocommerce.php:4013
+#: includes/class-byvano-scheduler.php:216
+msgid "Your API key was rejected. Generate a new key in your Byvano dashboard and reconnect."
+msgstr ""
+
+#: byvano-for-woocommerce.php:4018
+#: includes/class-byvano-scheduler.php:225
+msgid "Byvano is rate limiting this site. Please wait a moment and try again."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: byvano-for-woocommerce.php:4026
+#: includes/class-byvano-scheduler.php:201
+#, php-format
+msgid "Byvano returned an error (HTTP %d)."
+msgstr ""
+
+#: byvano-for-woocommerce.php:4044
+msgid "Byvano sent a response this plugin could not read."
+msgstr ""
+
+#: includes/class-byvano-api.php:96
+#: includes/class-byvano-api.php:182
+msgid "Could not read the uploaded file."
+msgstr ""
+
+#. translators: %s: maximum file size, e.g. "20 MB".
+#: includes/class-byvano-api.php:172
+#, php-format
+msgid "This server cannot stream uploads (the PHP cURL extension is not available), so files are limited to %s. Upload this file from your Byvano dashboard instead."
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:36
+msgid "Plugin version"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:41
+msgid "PHP version"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:46
+msgid "WordPress version"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:51
+msgid "WooCommerce version"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:52
+msgid "Not active"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:56
+msgid "Site uses HTTPS"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:57
+msgid "Yes"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:57
+msgid "No"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:61
+msgid "Outgoing HTTP requests"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:63
+msgid "Blocked by WP_HTTP_BLOCK_EXTERNAL"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:64
+msgid "Allowed"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:68
+msgid "Max upload size"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:73
+msgid "Large file uploads"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:75
+msgid "Streamed from disk (cURL)"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:76
+msgid "In memory, limited to 20 MB (cURL not available)"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:80
+msgid "Storefront analytics"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:82
+#: includes/class-byvano-diagnostics.php:109
+msgid "On"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:83
+#: includes/class-byvano-diagnostics.php:110
+msgid "Off"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:87
+msgid "API environment"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:90
+msgid "Production"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:94
+msgid "API endpoint"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:99
+msgid "Response cache"
+msgstr ""
+
+#. translators: %d: cache lifetime in seconds.
+#: includes/class-byvano-diagnostics.php:102
+#, php-format
+msgid "Enabled (%d seconds)"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:103
+msgid "Disabled"
+msgstr ""
+
+#: includes/class-byvano-diagnostics.php:107
+msgid "Debug logging"
+msgstr ""
+
+#. translators: %s: human readable time difference, e.g. "5 mins".
+#: includes/class-byvano-diagnostics.php:185
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:177
+msgid "Byvano sent a response this plugin could not read. Check Posts before trying again."
+msgstr ""
+
+#. translators: %s: name of the missing API permission, e.g. "accounts:write".
+#: includes/class-byvano-scheduler.php:211
+#, php-format
+msgid "Your API key does not include the \"%s\" permission. Create a new key with it in your Byvano dashboard and paste it in Settings."
+msgstr ""
+
+#. translators: %d: number of seconds.
+#: includes/class-byvano-scheduler.php:222
+#, php-format
+msgid "Byvano is rate limiting this site. Try again in %d seconds."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:294
+msgid "That request is not allowed."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:349
+msgid "That request is too large."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:360
+msgid "The request could not be read. Please try again."
+msgstr ""
+
+#. translators: %s: maximum upload size, e.g. "64 MB".
+#: includes/class-byvano-scheduler.php:526
+#: includes/class-byvano-scheduler.php:663
+#: includes/class-byvano-scheduler.php:1020
+#, php-format
+msgid "File too large. This site accepts files up to %s."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:548
+msgid "Unsupported file type. Use JPG, PNG, WebP, GIF, AVIF, MP4, WebM, MOV or M4V."
+msgstr ""
+
+#. translators: %s: maximum image size, e.g. "100 MB".
+#: includes/class-byvano-scheduler.php:559
+#: includes/class-byvano-scheduler.php:934
+#, php-format
+msgid "Images can be up to %s."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:683
+msgid "Choose a CSV file, or a ZIP file that contains your media and one CSV."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:819
+msgid "Today"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:822
+msgid "View"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:823
+msgid "—"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:828
+msgid "Reconnect your Byvano account to enable the scheduler"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:829
+msgid "The API key saved on this site was created before the scheduler existed and is not allowed to use it. Create a new API key in your Byvano dashboard, then paste it under Settings → API connection."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:836
+msgid "Queued"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:837
+msgid "Scheduled"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:840
+#: includes/class-byvano-scheduler.php:1039
+msgid "Failed"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:844
+msgid "Write your first post and schedule it to your connected accounts."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:846
+msgid "(no caption)"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:847
+msgid "Not scheduled"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:848
+#: includes/class-byvano-scheduler.php:892
+#: includes/class-byvano-scheduler.php:895
+msgid "Publish now"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:849
+msgid "Reschedule"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:850
+msgid "Edit post"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:851
+msgid "Delete this post? This cannot be undone. Posts that are already live on a social network are not removed from that network."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:852
+msgid "Publish this post to its accounts right now?"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:853
+msgid "Post deleted."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:854
+msgid "Post updated."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:855
+msgid "Publishing now. This can take a minute."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:856
+msgid "Post rescheduled."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:857
+msgid "Caption"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:858
+msgid "Date"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:859
+msgid "Time"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:860
+msgid "Choose a date and time."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:861
+msgid "That time is in the past."
+msgstr ""
+
+#. translators: %s: timezone name, e.g. "America/Chicago".
+#: includes/class-byvano-scheduler.php:863
+#, php-format
+msgid "Times are shown in %s."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:866
+msgid "Add post"
+msgstr ""
+
+#. translators: %s: number of additional posts on a calendar day.
+#: includes/class-byvano-scheduler.php:868
+#, php-format
+msgid "+%s more"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:871
+msgid "Create a post"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:872
+msgid "Accounts"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:873
+msgid "No publishing accounts are connected yet."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:874
+msgid "Connect accounts"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:875
+#: includes/class-byvano-scheduler.php:1136
+msgid "Manage accounts"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:876
+msgid "What do you want to share?"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:877
+msgid "Media"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:878
+msgid "Choose from media library"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:879
+msgid "Upload a file"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:880
+msgid "Use a Byvano video"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:881
+msgid "Videos you uploaded to Byvano. Imported YouTube, Instagram and TikTok videos cannot be re-published from here."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:882
+msgid "No uploaded Byvano videos found."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:883
+msgid "No media attached."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:884
+msgid "Post type"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:885
+msgid "Text"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:886
+msgid "Photo"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:888
+msgid "Reel / Short"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:889
+msgid "Story"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:890
+msgid "When"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:891
+msgid "Schedule"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:893
+msgid "Save as draft"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:894
+msgid "Schedule post"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:896
+msgid "Save draft"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:897
+msgid "Select at least one account."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:898
+msgid "Add a caption or attach media."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:899
+msgid "Post saved."
+msgstr ""
+
+#. translators: 1: platform name, 2: number of characters over the limit.
+#: includes/class-byvano-scheduler.php:901
+#, php-format
+msgid "%1$s: %2$s characters over the limit"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:902
+msgid "YouTube options"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:903
+msgid "Video title"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:904
+msgid "Visibility"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:905
+msgid "Public"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:906
+msgid "Unlisted"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:907
+msgid "Private"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:908
+msgid "Is this video made for kids?"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:909
+msgid "Yes, made for kids"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:910
+msgid "No, not made for kids"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:911
+#: includes/class-byvano-scheduler.php:965
+msgid "Choose…"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:912
+msgid "Tell YouTube whether the video is made for kids."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:915
+msgid "AI caption helper"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:916
+msgid "Describe the post in a sentence"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:917
+msgid "Tone (optional)"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:918
+msgid "Generate caption"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:919
+msgid "Generating…"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:920
+msgid "Use this caption"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:921
+msgid "Add a short description or attach media first."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:922
+msgid "Your description and the attached media link are sent to Byvano to draft a caption."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:927
+msgid "Byvano did not answer in time. Your post may have been saved, so check Posts before trying again. Trying again from here will not create a second copy."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:928
+msgid "Wait for the upload to finish, then try again."
+msgstr ""
+
+#. translators: 1: network name, 2: post type, e.g. "Story".
+#: includes/class-byvano-scheduler.php:930
+#, php-format
+msgid "%1$s cannot publish this post type (%2$s). Remove that account or change the post type."
+msgstr ""
+
+#. translators: %s: network name.
+#: includes/class-byvano-scheduler.php:932
+#, php-format
+msgid "%s needs an image or a video."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:935
+msgid "Replace the caption you wrote with this one?"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:936
+msgid "Clear this post and start again?"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:937
+msgid "Clear"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:938
+msgid "Byvano adds this line to your posts:"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:939
+msgid "See how to remove it"
+msgstr ""
+
+#. translators: 1: posts used, 2: monthly limit.
+#: includes/class-byvano-scheduler.php:941
+#, php-format
+msgid "%1$s of %2$s posts used this month"
+msgstr ""
+
+#. translators: 1: accounts connected, 2: limit.
+#: includes/class-byvano-scheduler.php:943
+#, php-format
+msgid "%1$s of %2$s accounts connected"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:944
+msgid "Unlimited posts and accounts"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:945
+msgid "Open the video editor"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:946
+msgid "Search files"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:947
+msgid "Posts on this day"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:948
+msgid "Cancel post"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:949
+msgid "Cancel this post? It stays in your list as canceled and will not be published."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:950
+msgid "Post canceled."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:951
+msgid "Saved, but at least one account reported a problem. See the post for details."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:952
+msgid "Alt text (describes the image)"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:953
+msgid "First comment"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:954
+msgid "More options"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:955
+msgid "Different caption for one network"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:956
+msgid "Uses the main caption"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:957
+msgid "Call to action"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:958
+msgid "Link"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:959
+msgid "Added to the end of the caption."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:960
+msgid "The link must start with https://"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:961
+msgid "Hashtags"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:962
+msgid "Separate with spaces or commas. Up to 30."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:963
+msgid "TikTok options"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:964
+msgid "Who can see this post"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:966
+msgid "Everyone"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:967
+msgid "Friends"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:968
+#: includes/class-byvano-scheduler.php:1041
+msgid "Followers"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:969
+msgid "Only me"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:970
+msgid "Allow comments"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:971
+msgid "Allow duets"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:972
+msgid "Allow stitches"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:973
+msgid "This post promotes a brand, product or service"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:974
+msgid "Your brand"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:975
+msgid "Branded content (paid partnership)"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:976
+msgid "By posting, you agree to TikTok’s Music Usage Confirmation."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:977
+msgid "Agree to the TikTok confirmation first."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:978
+msgid "Choose who can see the TikTok post."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:979
+msgid "Choose your brand, branded content, or both for TikTok."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:980
+msgid "TikTok branded content cannot be visible only to you."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:982
+msgid "Schedule many posts at once from a spreadsheet."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:983
+msgid "Fill in the template in Excel or Google Sheets, one row per post, and upload it as CSV. To include the media, upload a ZIP with the files and the CSV together."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:984
+msgid "Bulk import schedules Facebook, Instagram and LinkedIn posts. Use New post for other networks."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:985
+msgid "Download the template"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:986
+msgid "Choose a CSV or ZIP file"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:987
+msgid "Checking your file…"
+msgstr ""
+
+#. translators: 1: rows ready, 2: rows with errors.
+#: includes/class-byvano-scheduler.php:989
+#, php-format
+msgid "%1$s ready, %2$s need a fix"
+msgstr ""
+
+#. translators: %s: number of posts.
+#: includes/class-byvano-scheduler.php:991
+#, php-format
+msgid "Create posts (%s)"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:992
+msgid "Creating posts…"
+msgstr ""
+
+#. translators: 1: posts created, 2: rows that failed.
+#: includes/class-byvano-scheduler.php:994
+#, php-format
+msgid "Posts created: %1$s. Rows that failed: %2$s."
+msgstr ""
+
+#. translators: %s: number of posts.
+#: includes/class-byvano-scheduler.php:996
+#, php-format
+msgid "Moved to the next free day because of the daily limit: %s"
+msgstr ""
+
+#. translators: %s: number of files.
+#: includes/class-byvano-scheduler.php:998
+#, php-format
+msgid "Files added to your media library: %s. No CSV was found in the ZIP, so no post was created."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:999
+msgid "Row"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1000
+msgid "Status"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1001
+msgid "Ready"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1002
+msgid "Needs a fix"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1003
+msgid "Import another file"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1004
+msgid "Recent imports"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1005
+msgid "The import is still running or the connection was lost. Open Posts in a minute to see what was created before you upload the file again."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1006
+msgid "View posts"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1007
+msgid "Hashtag performance"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1008
+msgid "Hashtag"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1009
+msgid "Average reach"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1010
+msgid "No hashtag data in this period."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1014
+msgid "Upload images or videos to reuse them in your posts."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1021
+msgid "Delete this file from your Byvano media library? Scheduled posts that already use it keep their copy."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1022
+msgid "File deleted."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1023
+msgid "All files"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1024
+msgid "Unfiled"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1025
+msgid "New folder"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1026
+msgid "Folder name"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1027
+msgid "Create folder"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1028
+msgid "Images"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1030
+msgid "Load more"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1031
+msgid "Select"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1040
+msgid "Success rate"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1042
+msgid "Reach"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1043
+msgid "Views"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1044
+msgid "Video views"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1045
+msgid "Engagements"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1046
+msgid "Engagement rate"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1047
+msgid "Likes"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1048
+msgid "Comments"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1049
+msgid "Shares"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1050
+msgid "Post"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1053
+msgid "Publishing results"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1054
+msgid "Account performance"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1055
+msgid "Post performance"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1056
+msgid "No published posts in this period."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1057
+msgid "vs previous period"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1064
+msgid "Scheduling timezone"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1065
+msgid "Post times are entered and shown in this timezone. Changing it does not move posts that are already scheduled."
+msgstr ""
+
+#. translators: %s: current local date and time in the workspace timezone.
+#: includes/class-byvano-scheduler.php:1067
+#, php-format
+msgid "Current time there: %s"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1068
+msgid "Timezone saved."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1069
+msgid "Default accounts"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1070
+msgid "The default account for each network is pre-selected when you write a new post."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1077
+#: includes/class-byvano-scheduler.php:1112
+msgid "Social analytics"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1078
+#: includes/class-byvano-scheduler.php:1116
+msgid "Scheduler settings"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1079
+#: includes/class-byvano-scheduler.php:1124
+msgid "Plan, schedule and publish posts to your connected social accounts."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1080
+msgid "Everything scheduled and published, month by month."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1081
+msgid "Write once and publish to every account you choose."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1082
+msgid "Images and videos you can reuse in your posts."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1083
+msgid "Publishing results and how your posts performed."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1084
+msgid "Scheduling timezone and default accounts."
+msgstr ""
+
+#. translators: 1: social network name, 2: account name.
+#: includes/class-byvano-scheduler.php:1088
+#, php-format
+msgid "%1$s “%2$s” needs reconnecting"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1089
+msgid "Scheduled posts for this account cannot publish until it is reconnected."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1090
+msgid "All publishing accounts are healthy."
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1091
+msgid "No publishing account is connected yet."
+msgstr ""
+
+#. translators: %s: number of scheduled posts.
+#: includes/class-byvano-scheduler.php:1093
+#, php-format
+msgid "%s scheduled"
+msgstr ""
+
+#: includes/class-byvano-scheduler.php:1108
+msgid "Compose"
+msgstr ""

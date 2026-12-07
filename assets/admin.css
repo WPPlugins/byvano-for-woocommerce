@@ -1,0 +1,3891 @@
+/* ═══════════════════════════════════════════════════════════════
+   Byvano — wp-admin styles
+   One design system, mirroring the Byvano web dashboard:
+   warm page background, white cards, near-black primary actions,
+   coral = Video commerce, indigo = Scheduler.
+
+   1. Tokens            6. Home
+   2. Base + shell      7. Connections
+   3. Sidebar/top bar   8. Videos, import picker, tagging, products
+   4. Kit (buttons,     9. Widgets
+      fields, cards,   10. Analytics
+      pills, notes…)   11. Settings (billing, diagnostics, help, demo)
+   5. Modals + toasts  12. Responsive
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── 1. Tokens ─────────────────────────────────────────────── */
+.byvano-app {
+    --byv-bg: #F7F6F3;
+    --byv-surface: #ffffff;
+    --byv-soft: #f3f2ee;
+    --byv-ink: #111110;
+    --byv-ink-hover: #2b2b29;
+    --byv-ink-2: #3d3d3a;
+    --byv-muted: #6b6a65;
+    --byv-faint: #767570;
+    --byv-line: #ecebe6;
+    --byv-line-2: #e2e1dc;
+    --byv-field-line: #e5e7eb;
+
+    --byv-vc: #E5484D;
+    --byv-vc-soft: #FDECEB;
+    --byv-sc: #5B5BD6;
+    --byv-sc-soft: #EEEEFC;
+    --byv-sc-ink: #3b3ba8;
+
+    --byv-ok: #1a9d5b;
+    --byv-ok-soft: #e6f6ed;
+    --byv-ok-ink: #146c40;
+    --byv-warn: #b7791f;
+    --byv-warn-soft: #fdf4e3;
+    --byv-warn-ink: #7a5211;
+    --byv-bad: #d93036;
+    --byv-bad-soft: #fdecec;
+    --byv-bad-ink: #9b1c20;
+
+    --byv-r-card: 14px;
+    --byv-r-card-lg: 18px;
+    --byv-r-tile: 16px;
+    --byv-r-btn: 12px;
+    --byv-r-nav: 9px;
+    --byv-r-pill: 999px;
+
+    --byv-shadow-sm: 0 1px 2px rgba(17, 17, 16, 0.06);
+    --byv-shadow-md: 0 4px 12px rgba(17, 17, 16, 0.08);
+    --byv-shadow-xl: 0 24px 60px rgba(17, 17, 16, 0.22);
+
+    --byv-sidebar: 248px;
+    --byv-adminbar: 32px;
+    --byv-font: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ── 2. Base + shell ───────────────────────────────────────── */
+
+/* The plugin page sits on the site's warm background, edge to edge. */
+body.toplevel_page_byvano #wpcontent {
+    background: #F7F6F3;
+}
+
+.byvano-app {
+    margin-inline-start: -20px;
+    background: var(--byv-bg);
+    color: var(--byv-ink);
+    font-family: var(--byv-font);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+.byvano-app *,
+.byvano-app *::before,
+.byvano-app *::after {
+    box-sizing: border-box;
+}
+
+.byvano-app h1,
+.byvano-app h2,
+.byvano-app h3 {
+    margin: 0;
+    padding: 0;
+    color: var(--byv-ink);
+    font-family: inherit;
+    line-height: 1.3;
+}
+
+.byvano-app p {
+    margin: 0;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+.byvano-app small {
+    font-size: 12px;
+}
+
+.byvano-app a {
+    color: var(--byv-ink);
+}
+
+.byvano-app a:focus,
+.byvano-app button:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.byvano-app a:focus-visible,
+.byvano-app button:focus-visible {
+    outline: 2px solid rgba(17, 17, 16, 0.35);
+    outline-offset: 2px;
+}
+
+.byvano-app button {
+    font-family: inherit;
+}
+
+.byvano-app code {
+    padding: 2px 6px;
+    border-radius: 6px;
+    background: var(--byv-soft);
+    color: var(--byv-ink-2);
+    font-size: 12px;
+}
+
+.byvano-app img,
+.byvano-app video {
+    max-width: 100%;
+}
+
+.byvano-hidden {
+    display: none !important;
+}
+
+.byvano-icon {
+    flex-shrink: 0;
+    vertical-align: middle;
+}
+
+.byvano-shell {
+    display: flex;
+    align-items: flex-start;
+    min-height: calc(100vh - var(--byv-adminbar));
+}
+
+.byvano-content {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.byvano-main {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 28px;
+}
+
+.byvano-panel,
+.byvano-subpanel {
+    display: none;
+}
+
+.byvano-panel.active,
+.byvano-subpanel.active {
+    display: block;
+}
+
+/* ── 3. Sidebar + top bar ──────────────────────────────────── */
+.byvano-sidebar {
+    position: sticky;
+    top: var(--byv-adminbar);
+    display: flex;
+    flex: 0 0 var(--byv-sidebar);
+    flex-direction: column;
+    width: var(--byv-sidebar);
+    height: calc(100vh - var(--byv-adminbar));
+    border-right: 1px solid var(--byv-line);
+    background: var(--byv-surface);
+}
+
+.byvano-brand {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 18px 10px;
+    text-decoration: none;
+}
+
+.byvano-brand-name {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--byv-ink);
+}
+
+.byvano-logo-mark {
+    flex-shrink: 0;
+    border-radius: 8px;
+}
+
+.byvano-ws-chip {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 8px;
+    margin: 6px 12px 8px;
+    padding: 8px 10px;
+    border: 1px solid var(--byv-line);
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.byvano-ws-initial {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    background: linear-gradient(135deg, #ffb86b, #e5484d);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.byvano-ws-name {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-ws-plan {
+    flex-shrink: 0;
+    padding: 1px 7px;
+    border-radius: var(--byv-r-pill);
+    background: var(--byv-soft);
+    color: var(--byv-ink-2);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.byvano-nav {
+    flex: 1 1 auto;
+    min-height: 0;
+    padding: 4px 10px;
+    overflow-y: auto;
+}
+
+.byvano-nav-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 14px 10px 6px;
+    color: var(--byv-muted);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.byvano-nav-dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 2px;
+    background: #BBBBB6;
+}
+
+.byvano-nav-dot-vc { background: var(--byv-vc); }
+.byvano-nav-dot-sc { background: var(--byv-sc); }
+.byvano-nav-dot-ink { background: var(--byv-ink); }
+.byvano-nav-dot-muted { background: #BBBBB6; }
+
+.byvano-tab {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin: 1px 0;
+    padding: 8px 10px;
+    border: 0;
+    border-radius: var(--byv-r-nav);
+    background: transparent;
+    color: var(--byv-ink-2);
+    font-size: 13.5px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.byvano-tab:hover {
+    background: var(--byv-soft);
+}
+
+.byvano-tab.active,
+.byvano-tab.active:hover {
+    background: var(--byv-ink);
+    color: #fff;
+}
+
+.byvano-tab-label {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-side-foot {
+    flex-shrink: 0;
+    padding: 10px;
+    border-top: 1px solid var(--byv-line);
+}
+
+.byvano-app a.byvano-side-link {
+    color: var(--byv-ink-2);
+}
+
+.byvano-side-ext {
+    display: inline-flex;
+    color: var(--byv-muted);
+}
+
+.byvano-side-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px;
+}
+
+.byvano-side-avatar {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #818cf8, #a855f7);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.byvano-side-user-text {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.byvano-side-user-name,
+.byvano-side-user-mail {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-side-user-name {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.byvano-side-user-mail {
+    color: var(--byv-muted);
+    font-size: 11.5px;
+}
+
+.byvano-topbar {
+    position: sticky;
+    top: var(--byv-adminbar);
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 60px;
+    padding: 0 28px;
+    border-bottom: 1px solid var(--byv-line);
+    background: rgba(247, 246, 243, 0.85);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+}
+
+.byvano-crumbs {
+    min-width: 0;
+    overflow: hidden;
+    color: var(--byv-muted);
+    font-size: 13px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-crumbs b {
+    color: var(--byv-ink);
+    font-weight: 600;
+}
+
+.byvano-crumb-sep {
+    margin: 0 6px;
+}
+
+.byvano-topbar-actions {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.byvano-app .byvano-topbar-cta {
+    height: 36px;
+    padding: 0 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.byvano-icon-btn {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid var(--byv-line-2);
+    border-radius: 10px;
+    background: var(--byv-surface);
+    color: var(--byv-ink-2);
+    cursor: pointer;
+    transition: background-color 0.15s, border-color 0.15s;
+}
+
+.byvano-icon-btn:hover {
+    border-color: #d1d5db;
+    background: #f9fafb;
+}
+
+.byvano-icon-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.byvano-icon-btn-sm {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+}
+
+/* Page title block (kit: PageTitle). */
+.byvano-panel-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.byvano-panel-header > div:first-child {
+    flex: 1 1 260px;
+    min-width: 0;
+}
+
+.byvano-page-heading,
+.byvano-app h1.byvano-page-heading {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+}
+
+.byvano-app .byvano-page-desc {
+    margin-top: 4px;
+    color: var(--byv-muted);
+    font-size: 14px;
+}
+
+.byvano-subpanel > .byvano-page-desc {
+    margin-bottom: 22px;
+}
+
+.byvano-panel-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ── 4. Kit ────────────────────────────────────────────────── */
+
+/* Buttons */
+.byvano-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 40px;
+    padding: 0 16px;
+    border: 1px solid transparent;
+    border-radius: var(--byv-r-btn);
+    background: transparent;
+    color: var(--byv-ink);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.15s, border-color 0.15s, color 0.15s, transform 0.15s;
+}
+
+.byvano-btn:active {
+    transform: scale(0.98);
+}
+
+.byvano-btn:disabled,
+.byvano-btn[disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.byvano-btn-sm {
+    gap: 6px;
+    height: 32px;
+    padding: 0 12px;
+    font-size: 12px;
+}
+
+.byvano-app .byvano-btn-primary {
+    background: var(--byv-ink);
+    color: #fff;
+}
+
+.byvano-app .byvano-btn-primary:hover {
+    background: var(--byv-ink-hover);
+    color: #fff;
+}
+
+.byvano-app .byvano-btn-outline {
+    border-color: var(--byv-field-line);
+    background: var(--byv-surface);
+    color: #374151;
+}
+
+.byvano-app .byvano-btn-outline:hover {
+    background: #f9fafb;
+    color: var(--byv-ink);
+}
+
+.byvano-app .byvano-btn-ghost {
+    color: #4b5563;
+}
+
+.byvano-app .byvano-btn-ghost:hover {
+    background: #f3f4f6;
+}
+
+.byvano-app .byvano-btn-ghost-danger,
+.byvano-app .byvano-btn-ghost-danger:hover {
+    color: var(--byv-bad);
+}
+
+.byvano-app .byvano-btn-ghost-danger:hover {
+    background: var(--byv-bad-soft);
+}
+
+.byvano-app .byvano-btn-danger {
+    background: #dc2626;
+    color: #fff;
+}
+
+.byvano-app .byvano-btn-danger:hover {
+    background: #b91c1c;
+    color: #fff;
+}
+
+.byvano-link,
+.byvano-app a.byvano-upgrade-link {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* Fields */
+.byvano-app .byvano-input,
+.byvano-app .byvano-select {
+    width: 100%;
+    max-width: none;
+    min-height: 40px;
+    height: 40px;
+    margin: 0;
+    padding: 0 14px;
+    border: 1px solid var(--byv-field-line);
+    border-radius: var(--byv-r-btn);
+    background-color: var(--byv-surface);
+    box-shadow: none;
+    color: var(--byv-ink);
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.4;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.byvano-app textarea.byvano-input {
+    height: auto;
+    padding: 10px 14px;
+    line-height: 1.6;
+    resize: vertical;
+}
+
+.byvano-app .byvano-select {
+    padding-right: 34px;
+    cursor: pointer;
+}
+
+.byvano-app .byvano-input::placeholder {
+    color: #9ca3af;
+}
+
+.byvano-app .byvano-input:focus,
+.byvano-app .byvano-select:focus {
+    border-color: var(--byv-ink);
+    box-shadow: 0 0 0 4px rgba(17, 17, 16, 0.05);
+    outline: none;
+}
+
+.byvano-app .byvano-input:disabled,
+.byvano-app .byvano-select:disabled {
+    opacity: 0.6;
+}
+
+.byvano-field-group {
+    margin-bottom: 16px;
+}
+
+.byvano-field-group > label {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--byv-ink);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.byvano-app .byvano-field-group > .byvano-desc {
+    margin-top: 6px;
+}
+
+.byvano-key-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.byvano-key-row .byvano-input {
+    flex: 1 1 200px;
+    width: auto;
+    min-width: 0;
+}
+
+.byvano-form-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.byvano-form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.byvano-form-actions-flush {
+    margin-top: 0;
+}
+
+.byvano-app .byvano-form-help {
+    margin: -4px 0 16px;
+}
+
+.byvano-app .byvano-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0;
+    color: var(--byv-ink);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.byvano-app .byvano-checkbox-label input {
+    flex-shrink: 0;
+    margin: 0;
+}
+
+/* Toggle (kit: Toggle). A checkbox drawn as a switch. */
+.byvano-app input[type="checkbox"].byvano-toggle {
+    position: relative;
+    flex-shrink: 0;
+    width: 44px;
+    min-width: 44px;
+    height: 24px;
+    min-height: 24px;
+    margin: 0;
+    border: 0;
+    border-radius: var(--byv-r-pill);
+    background: #e5e7eb;
+    box-shadow: none;
+    -webkit-appearance: none;
+    appearance: none;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.byvano-app input[type="checkbox"].byvano-toggle::before,
+.byvano-app input[type="checkbox"].byvano-toggle:checked::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    float: none;
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    transition: transform 0.15s;
+}
+
+.byvano-app input[type="checkbox"].byvano-toggle:checked {
+    background: var(--byv-ink);
+}
+
+.byvano-app input[type="checkbox"].byvano-toggle:checked::before {
+    transform: translateX(20px);
+}
+
+.byvano-app input[type="checkbox"].byvano-toggle:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.byvano-app input[type="checkbox"].byvano-toggle:focus-visible {
+    outline: 2px solid rgba(17, 17, 16, 0.35);
+    outline-offset: 2px;
+}
+
+/* Cards (kit: Panel) */
+.byvano-card {
+    margin-bottom: 16px;
+    padding: 20px;
+    border: 1px solid var(--byv-line);
+    border-radius: var(--byv-r-card);
+    background: var(--byv-surface);
+}
+
+.byvano-card-spaced {
+    margin-top: 16px;
+}
+
+.byvano-card-list {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.byvano-card-title,
+.byvano-app h2.byvano-card-title {
+    margin-bottom: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+.byvano-card-header-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.byvano-card-header-row .byvano-card-title {
+    margin-bottom: 0;
+}
+
+.byvano-card-header-row > .byvano-panel-actions,
+.byvano-card-header-row > .byvano-close-btn,
+.byvano-card-header-row > .byvano-card-aside,
+.byvano-card-header-row > .byvano-setup-bar {
+    margin-left: auto;
+}
+
+.byvano-card-aside {
+    color: var(--byv-muted);
+}
+
+.byvano-section-label,
+.byvano-app h3.byvano-section-label {
+    margin: 24px 0 10px;
+    color: var(--byv-muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+/* Text helpers */
+.byvano-app .byvano-desc {
+    color: var(--byv-muted);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.byvano-dim {
+    color: var(--byv-muted);
+}
+
+.byvano-app .byvano-centered-note {
+    padding: 24px 12px;
+    text-align: center;
+}
+
+.byvano-spaced-note {
+    margin-top: 16px;
+}
+
+.byvano-app .byvano-error-text {
+    color: var(--byv-bad);
+    font-size: 12.5px;
+}
+
+.byvano-ok-text {
+    color: var(--byv-ok);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Pills (kit: StatusPill) and chips */
+.byvano-pill,
+.byvano-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 10px;
+    border-radius: var(--byv-r-pill);
+    background: var(--byv-soft);
+    color: var(--byv-ink-2);
+    font-size: 11.5px;
+    font-weight: 600;
+    line-height: 1.5;
+    white-space: nowrap;
+}
+
+.byvano-chip {
+    gap: 5px;
+    padding: 2px 8px;
+    font-size: 11px;
+}
+
+.byvano-pill-dot {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.byvano-pill-ok { background: var(--byv-ok-soft); color: var(--byv-ok); }
+.byvano-pill-warn { background: var(--byv-warn-soft); color: var(--byv-warn); }
+.byvano-pill-bad { background: var(--byv-bad-soft); color: var(--byv-bad); }
+.byvano-pill-sc { background: var(--byv-sc-soft); color: var(--byv-sc); }
+.byvano-pill-vc { background: #fdeceb; color: var(--byv-vc); }
+.byvano-pill-neutral { background: var(--byv-soft); color: var(--byv-ink-2); }
+
+.byvano-status-dot {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 7px;
+    height: 7px;
+    margin-right: 7px;
+    border-radius: 50%;
+    background: #BBBBB6;
+}
+
+.byvano-dot-ok { background: var(--byv-ok); }
+.byvano-dot-warn { background: var(--byv-warn); }
+.byvano-dot-error { background: var(--byv-bad); }
+
+/* Notes (kit: Note) */
+.byvano-note,
+.byvano-inline-warning,
+.byvano-info-card,
+.byvano-warning-card,
+.byvano-limit-banner {
+    margin-bottom: 16px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+.byvano-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.byvano-note > .byvano-icon {
+    margin-top: 1px;
+}
+
+.byvano-note > div {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.byvano-note-info,
+.byvano-info-card {
+    background: var(--byv-sc-soft);
+    color: var(--byv-sc-ink);
+}
+
+.byvano-note-warn,
+.byvano-inline-warning {
+    background: var(--byv-warn-soft);
+    color: var(--byv-warn-ink);
+}
+
+.byvano-note-ok {
+    background: var(--byv-ok-soft);
+    color: var(--byv-ok-ink);
+}
+
+.byvano-note-bad {
+    background: var(--byv-bad-soft);
+    color: var(--byv-bad-ink);
+}
+
+.byvano-rows > .byvano-note,
+.byvano-modal .byvano-inline-warning {
+    margin-bottom: 0;
+}
+
+.byvano-modal .byvano-inline-warning {
+    margin-top: 12px;
+}
+
+.byvano-inline-warning .byvano-btn {
+    margin-left: 6px;
+}
+
+.byvano-info-card {
+    padding: 16px 18px;
+    border-radius: var(--byv-r-card);
+}
+
+.byvano-info-title {
+    margin-bottom: 4px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.byvano-app .byvano-info-body {
+    margin-bottom: 6px;
+    font-size: 13px;
+}
+
+.byvano-app .byvano-info-card a {
+    color: inherit;
+    font-weight: 600;
+}
+
+/* Amber banner: plan limits, scheduler reconnect. */
+.byvano-warning-card,
+.byvano-limit-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border: 1px solid #fde68a;
+    border-radius: var(--byv-r-card);
+    background: #fffbeb;
+    color: #78350f;
+}
+
+.byvano-warning-main,
+.byvano-limit-banner > p {
+    flex: 1 1 260px;
+    min-width: 0;
+}
+
+.byvano-warning-title {
+    font-weight: 600;
+}
+
+.byvano-limit-warning {
+    color: var(--byv-bad);
+    font-weight: 600;
+}
+
+/* Inline status line under a form field. */
+.byvano-status {
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.byvano-status:empty {
+    display: none;
+}
+
+.byvano-status-success { color: var(--byv-ok); }
+.byvano-status-error { color: var(--byv-bad); }
+.byvano-status-loading { color: var(--byv-muted); }
+
+/* Empty state (ui: EmptyState) */
+.byvano-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 24px;
+    text-align: center;
+}
+
+.byvano-app .byvano-empty-state > p {
+    max-width: 380px;
+    color: var(--byv-muted);
+    font-size: 14px;
+}
+
+.byvano-empty-state > .byvano-btn {
+    margin-top: 16px;
+}
+
+.byvano-empty-compact {
+    padding: 20px 12px;
+}
+
+.byvano-empty-icon {
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    margin-bottom: 12px;
+    border-radius: 16px;
+    background: var(--byv-soft);
+    color: var(--byv-muted);
+}
+
+.byvano-app .byvano-tone-vc {
+    background: var(--byv-vc-soft);
+    color: var(--byv-vc);
+}
+
+.byvano-app .byvano-tone-sc {
+    background: var(--byv-sc-soft);
+    color: var(--byv-sc);
+}
+
+.byvano-loading-spinner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 28px 12px;
+    color: var(--byv-muted);
+    font-size: 13px;
+}
+
+.byvano-loading-spinner::before {
+    content: "";
+    width: 14px;
+    height: 14px;
+    border: 2px solid currentColor;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: byvano-spin 0.7s linear infinite;
+}
+
+@keyframes byvano-spin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes byvano-fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes byvano-slide-up {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: none; }
+}
+
+/* Progress bars (kit: Bar) */
+.byvano-bar,
+.byvano-progress-bar,
+.byvano-limit-bar,
+.byvano-funnel-bar-bg {
+    height: 6px;
+    overflow: hidden;
+    border-radius: var(--byv-r-pill);
+    background: var(--byv-soft);
+}
+
+.byvano-bar > i,
+.byvano-progress-fill,
+.byvano-limit-fill,
+.byvano-funnel-bar-fill {
+    display: block;
+    width: 0;
+    height: 100%;
+    border-radius: var(--byv-r-pill);
+    background: var(--byv-ok);
+    transition: width 0.2s;
+}
+
+.byvano-progress-bar {
+    height: 8px;
+    margin-top: 16px;
+}
+
+.byvano-progress-fill {
+    background: var(--byv-ink);
+}
+
+/* Brand tiles (kit: PlatformTile) */
+.byvano-ptile {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: #111;
+    color: #fff;
+}
+
+.byvano-ptile-xs { width: 18px; height: 18px; border-radius: 5px; }
+.byvano-ptile-sm { width: 24px; height: 24px; border-radius: 7px; }
+.byvano-ptile-lg { width: 44px; height: 44px; border-radius: 12px; }
+
+.byvano-app .byvano-pf-facebook { background: #1877F2; }
+.byvano-app .byvano-pf-instagram { background: #E4405F; }
+.byvano-app .byvano-pf-youtube { background: #FF0000; }
+.byvano-app .byvano-pf-linkedin { background: #0A66C2; }
+.byvano-app .byvano-pf-tiktok { background: #111111; }
+.byvano-app .byvano-pf-telegram { background: #229ED9; }
+.byvano-app .byvano-pf-twitter { background: #111111; }
+.byvano-app .byvano-pf-pinterest { background: #BD081C; }
+.byvano-app .byvano-pf-snapchat { background: #b5a900; }
+.byvano-app .byvano-pf-upload { background: #5B5BD6; }
+.byvano-app .byvano-pf-other { background: #888888; }
+
+/* List rows ("Needs attention", top videos) */
+.byvano-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px 0;
+    border: 0;
+    border-top: 1px solid var(--byv-line);
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+}
+
+.byvano-row:first-child {
+    border-top: 0;
+    padding-top: 2px;
+}
+
+.byvano-row:last-child {
+    padding-bottom: 2px;
+}
+
+button.byvano-row {
+    cursor: pointer;
+}
+
+button.byvano-row:hover {
+    opacity: 0.8;
+}
+
+.byvano-row-main {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.byvano-row-main > b,
+.byvano-row-main > small {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-row-main > b {
+    font-size: 13.5px;
+    font-weight: 600;
+}
+
+.byvano-row-main > small {
+    color: var(--byv-muted);
+}
+
+.byvano-row-icon {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: var(--byv-soft);
+    color: var(--byv-ink);
+}
+
+.byvano-row-icon-lg {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+}
+
+.byvano-row-thumb {
+    position: relative;
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    overflow: hidden;
+    border-radius: 9px;
+    background: var(--byv-soft);
+}
+
+.byvano-rows > .byvano-desc + .byvano-btn {
+    margin-top: 12px;
+}
+
+/* Thumbnails (shared) */
+.byvano-thumb-wrap {
+    position: absolute;
+    inset: 0;
+    display: block;
+}
+
+.byvano-thumb-img,
+.byvano-thumb-video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.byvano-video-thumb-placeholder {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    background: var(--byv-soft);
+    color: var(--byv-muted);
+}
+
+/* Segmented control (ui: SegmentedControl) */
+.byvano-seg {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    max-width: 100%;
+    padding: 4px;
+    border-radius: 12px;
+    background: #f3f4f6;
+}
+
+.byvano-filter-bar {
+    margin-bottom: 16px;
+}
+
+.byvano-filter-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #6b7280;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.byvano-filter-btn:hover {
+    color: var(--byv-ink);
+}
+
+.byvano-filter-btn.active {
+    background: var(--byv-surface);
+    box-shadow: var(--byv-shadow-sm);
+    color: var(--byv-ink);
+}
+
+.byvano-seg-sm .byvano-filter-btn {
+    padding: 4px 10px;
+    font-size: 11px;
+}
+
+/* Dropdown menu (ui: Menu) */
+.byvano-dropdown {
+    position: relative;
+}
+
+.byvano-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    z-index: 40;
+    display: none;
+    width: 240px;
+    padding: 6px;
+    border: 1px solid var(--byv-field-line);
+    border-radius: 16px;
+    background: var(--byv-surface);
+    box-shadow: var(--byv-shadow-xl);
+    animation: byvano-slide-up 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.byvano-dropdown-menu.show {
+    display: block;
+}
+
+.byvano-dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 8px 10px;
+    border: 0;
+    border-radius: 12px;
+    background: none;
+    color: var(--byv-ink);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: left;
+    cursor: pointer;
+}
+
+.byvano-dropdown-item:hover {
+    background: #f9fafb;
+}
+
+.byvano-dropdown-item:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.byvano-dropdown-item .byvano-dim {
+    font-size: 12px;
+    font-weight: 400;
+}
+
+/* ── 5. Modals + toasts ────────────────────────────────────── */
+/* PHP prints the dialogs hidden (inline display:none); JS shows them as flex. */
+.byvano-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba(17, 24, 39, 0.4);
+    -webkit-backdrop-filter: blur(2px);
+    backdrop-filter: blur(2px);
+    animation: byvano-fade-in 0.15s ease-out;
+}
+
+.byvano-modal {
+    width: 100%;
+    max-width: 640px;
+    max-height: calc(100vh - 48px);
+    padding: 20px;
+    overflow-y: auto;
+    border-radius: 16px;
+    background: var(--byv-surface);
+    box-shadow: var(--byv-shadow-xl);
+    animation: byvano-slide-up 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.byvano-modal-sm { max-width: 440px; }
+.byvano-modal-lg { max-width: 920px; }
+
+.byvano-modal .byvano-card-title {
+    font-size: 16px;
+}
+
+.byvano-modal .byvano-form-actions {
+    justify-content: flex-end;
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid #f3f4f6;
+}
+
+.byvano-app .byvano-modal-text {
+    margin-top: -6px;
+}
+
+.byvano-close-btn {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 0;
+    border-radius: 10px;
+    background: none;
+    color: #6b7280;
+    cursor: pointer;
+}
+
+.byvano-close-btn:hover {
+    background: #f3f4f6;
+    color: var(--byv-ink);
+}
+
+.byvano-toasts {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 100001;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: min(380px, calc(100vw - 48px));
+}
+
+.byvano-toast {
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: var(--byv-ink);
+    box-shadow: var(--byv-shadow-xl);
+    color: #fff;
+    font-size: 13.5px;
+    font-weight: 500;
+    animation: byvano-slide-up 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+.byvano-toast-success { background: var(--byv-ok-ink); }
+.byvano-toast-error { background: #b91c1c; }
+
+.byvano-toast-out {
+    opacity: 0;
+    transform: translateY(6px);
+}
+
+/* Connect screen (no API key yet) */
+.byvano-not-connected {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: calc(100vh - var(--byv-adminbar));
+    padding: 64px 20px;
+}
+
+.byvano-connect-card {
+    width: 100%;
+    max-width: 520px;
+    padding: 32px;
+    border: 1px solid var(--byv-line);
+    border-radius: var(--byv-r-card-lg);
+    background: var(--byv-surface);
+    box-shadow: var(--byv-shadow-md);
+    text-align: center;
+}
+
+.byvano-brand-center {
+    justify-content: center;
+    padding: 0 0 18px;
+}
+
+.byvano-brand-center .byvano-brand-name {
+    font-size: 20px;
+}
+
+.byvano-app .byvano-connect-card h2 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.byvano-app .byvano-connect-card > p {
+    margin-top: 6px;
+    color: var(--byv-muted);
+}
+
+.byvano-connect-field {
+    margin-top: 24px;
+    text-align: left;
+}
+
+.byvano-app .byvano-connect-hint {
+    margin-top: 16px;
+}
+
+/* ── 6. Home ───────────────────────────────────────────────── */
+.byvano-setup-bar {
+    width: 160px;
+    max-width: 40%;
+}
+
+.byvano-quick-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.byvano-step {
+    display: block;
+    padding: 12px;
+    border: 1px solid var(--byv-line);
+    border-radius: 12px;
+    background: var(--byv-surface);
+    color: var(--byv-ink);
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.byvano-step:hover {
+    border-color: #c9c8c2;
+    box-shadow: var(--byv-shadow-sm);
+}
+
+.byvano-step-mark {
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    margin-bottom: 8px;
+    border: 1.5px solid var(--byv-line-2);
+    border-radius: 50%;
+    color: var(--byv-ink-2);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.byvano-step.done .byvano-step-mark {
+    border-color: var(--byv-ok);
+    background: var(--byv-ok);
+    color: #fff;
+}
+
+.byvano-step-title {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.byvano-app .byvano-step-hint {
+    display: block;
+    color: var(--byv-muted);
+    font-size: 11.5px;
+}
+
+.byvano-step-who {
+    display: block;
+    margin-top: 6px;
+    color: var(--byv-muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.byvano-who-vc { color: var(--byv-vc); }
+
+.byvano-sum-grid,
+.byvano-home-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.byvano-home-grid {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: start;
+}
+
+.byvano-home-grid > .byvano-card {
+    margin-bottom: 0;
+}
+
+/* Product summary cards with the coloured top border. */
+.byvano-sum {
+    position: relative;
+    overflow: hidden;
+    padding: 22px;
+    border: 1px solid var(--byv-line);
+    border-radius: var(--byv-r-card-lg);
+    background: var(--byv-surface);
+}
+
+.byvano-sum::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 4px;
+    background: var(--byv-ink);
+}
+
+.byvano-sum-vc::before { background: var(--byv-vc); }
+.byvano-sum-sc::before { background: var(--byv-sc); }
+
+.byvano-sum-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.byvano-sum-icon {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    background: var(--byv-soft);
+}
+
+.byvano-sum-vc .byvano-sum-icon {
+    background: var(--byv-vc-soft);
+    color: var(--byv-vc);
+}
+
+.byvano-sum-sc .byvano-sum-icon {
+    background: var(--byv-sc-soft);
+    color: var(--byv-sc);
+}
+
+.byvano-sum-titles {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.byvano-app .byvano-sum-titles h2 {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.byvano-sum-titles small {
+    display: block;
+    overflow: hidden;
+    color: var(--byv-muted);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-mini-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin: 16px 0;
+}
+
+.byvano-mini {
+    display: block;
+    padding: 10px 12px;
+    border: 0;
+    border-radius: 11px;
+    background: var(--byv-soft);
+    color: var(--byv-ink);
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.byvano-mini:hover {
+    background: #eceae4;
+}
+
+.byvano-mini > b {
+    display: block;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.3;
+}
+
+.byvano-app .byvano-mini > small {
+    display: block;
+    color: var(--byv-muted);
+    font-size: 11.5px;
+    line-height: 1.35;
+}
+
+.byvano-sum-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.byvano-sum-link {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--byv-muted);
+    font-family: inherit;
+    font-size: 12.5px;
+    cursor: pointer;
+}
+
+.byvano-sum-link:hover {
+    color: var(--byv-ink);
+}
+
+.byvano-sum-link > b {
+    color: var(--byv-ink);
+}
+
+/* ── 7. Connections ────────────────────────────────────────── */
+.byvano-acct-summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 16px;
+    margin-bottom: 16px;
+    color: var(--byv-muted);
+    font-size: 13px;
+}
+
+.byvano-acct-health {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.byvano-acct-health.ok { color: var(--byv-ok); }
+
+.byvano-acct-health.bad {
+    color: var(--byv-bad);
+    font-weight: 600;
+}
+
+.byvano-acct-grid,
+.byvano-net-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.byvano-net-grid {
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+}
+
+.byvano-acct-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid var(--byv-line);
+    border-radius: var(--byv-r-tile);
+    background: var(--byv-surface);
+    transition: box-shadow 0.15s;
+}
+
+.byvano-acct-card:hover {
+    box-shadow: var(--byv-shadow-md);
+}
+
+.byvano-acct-card.attention {
+    border-color: #f3c9ca;
+}
+
+.byvano-acct-bar {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 4px;
+    border-radius: var(--byv-r-tile) var(--byv-r-tile) 0 0;
+}
+
+.byvano-acct-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.byvano-acct-id {
+    min-width: 0;
+    margin-top: 12px;
+}
+
+.byvano-acct-id > b,
+.byvano-acct-id > small {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-acct-id > b {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.byvano-app .byvano-acct-id > small {
+    color: var(--byv-muted);
+    font-size: 12.5px;
+}
+
+.byvano-app ul.byvano-caps {
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.byvano-cap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 6px;
+    color: var(--byv-faint);
+    font-size: 12.5px;
+}
+
+.byvano-cap.on {
+    color: var(--byv-ink);
+    font-weight: 500;
+}
+
+.byvano-cap-mark {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 6px;
+    background: var(--byv-soft);
+    color: #b5b4ae;
+}
+
+.byvano-cap-vc .byvano-cap-mark {
+    background: var(--byv-vc-soft);
+    color: var(--byv-vc);
+}
+
+.byvano-cap-sc .byvano-cap-mark {
+    background: var(--byv-sc-soft);
+    color: var(--byv-sc);
+}
+
+.byvano-net-lines {
+    margin-top: 8px;
+    padding-top: 4px;
+    border-top: 1px solid var(--byv-line);
+}
+
+.byvano-net-line {
+    padding: 10px 0;
+    border-top: 1px solid var(--byv-line);
+}
+
+.byvano-net-line:first-child {
+    border-top: 0;
+}
+
+.byvano-net-purpose {
+    margin-bottom: 4px;
+    color: var(--byv-muted);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.byvano-net-purpose:empty {
+    display: none;
+}
+
+.byvano-net-account {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+}
+
+.byvano-net-account:empty {
+    display: none;
+}
+
+.byvano-net-acct {
+    max-width: 100%;
+    overflow: hidden;
+    font-size: 13px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-net-sub {
+    color: var(--byv-muted);
+    font-size: 12px;
+}
+
+.byvano-net-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.byvano-net-actions:empty {
+    display: none;
+}
+
+.byvano-net-pending {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 12px;
+    background: var(--byv-sc-soft);
+}
+
+.byvano-net-pending-title {
+    color: var(--byv-sc-ink);
+    font-size: 12.5px;
+    font-weight: 600;
+}
+
+.byvano-app .byvano-net-error {
+    margin: 10px 0 0;
+}
+
+.byvano-add-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 220px;
+    padding: 16px;
+    border: 2px dashed var(--byv-line-2);
+    border-radius: var(--byv-r-tile);
+    background: transparent;
+    color: var(--byv-muted);
+    font-family: inherit;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.15s, color 0.15s;
+}
+
+.byvano-add-tile:hover {
+    border-color: var(--byv-ink);
+    color: var(--byv-ink);
+}
+
+.byvano-add-mark {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--byv-surface);
+    box-shadow: var(--byv-shadow-sm);
+}
+
+.byvano-add-tile > b {
+    font-size: 14px;
+}
+
+.byvano-add-tile > small {
+    max-width: 180px;
+}
+
+.byvano-net-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    min-width: 0;
+    min-height: 170px;
+    padding: 16px;
+    border: 1px solid var(--byv-line);
+    border-radius: var(--byv-r-tile);
+    background: var(--byv-surface);
+    transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.byvano-net-tile:hover {
+    box-shadow: var(--byv-shadow-md);
+    transform: translateY(-2px);
+}
+
+.byvano-net-tile-main {
+    width: 100%;
+    min-width: 0;
+}
+
+.byvano-net-tile-main > b,
+.byvano-net-tile-main > small,
+.byvano-net-tile-main > span {
+    display: block;
+}
+
+.byvano-app .byvano-net-tile-main > small {
+    color: var(--byv-muted);
+}
+
+.byvano-net-tile-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-top: auto;
+}
+
+.byvano-net-tile-actions:empty {
+    display: none;
+}
+
+.byvano-net-tile > .byvano-net-error {
+    width: 100%;
+    margin: 0;
+}
+
+/* ── 8. Videos, import picker, tagging, products ───────────── */
+.byvano-video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 16px;
+}
+
+.byvano-grid-span {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+.byvano-video-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--byv-line);
+    border-radius: var(--byv-r-card);
+    background: var(--byv-surface);
+    cursor: pointer;
+    transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.byvano-video-card:hover {
+    box-shadow: var(--byv-shadow-md);
+    transform: translateY(-2px);
+}
+
+.byvano-video-thumb {
+    position: relative;
+    aspect-ratio: 9 / 16;
+    background: var(--byv-soft);
+}
+
+.byvano-video-badge,
+.byvano-video-status,
+.byvano-video-tag-count {
+    position: absolute;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+.byvano-video-badge {
+    top: 8px;
+    left: 8px;
+    padding: 2px 6px;
+    border-radius: 6px;
+    background: #888;
+    color: #fff;
+    font-weight: 700;
+}
+
+.byvano-video-status,
+.byvano-video-tag-count {
+    padding: 2px 6px;
+    border-radius: var(--byv-r-pill);
+    background: rgba(255, 255, 255, 0.95);
+    color: var(--byv-muted);
+    font-weight: 600;
+}
+
+.byvano-video-status {
+    top: 8px;
+    right: 8px;
+}
+
+.byvano-video-status.published {
+    color: var(--byv-ok);
+}
+
+.byvano-video-status .byvano-pill-dot {
+    width: 6px;
+    height: 6px;
+}
+
+.byvano-video-tag-count {
+    bottom: 8px;
+    left: 8px;
+}
+
+.byvano-video-tag-count.has {
+    background: #fdeceb;
+    color: var(--byv-vc);
+}
+
+.byvano-video-info {
+    padding: 10px;
+}
+
+.byvano-video-title {
+    overflow: hidden;
+    font-size: 13px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-video-meta {
+    color: var(--byv-muted);
+    font-size: 11.5px;
+}
+
+/* Upload dialog */
+.byvano-upload-zone {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 28px 16px;
+    border: 2px dashed var(--byv-line-2);
+    border-radius: 16px;
+    text-align: center;
+}
+
+.byvano-upload-zone .byvano-empty-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 0;
+}
+
+.byvano-upload-zone #upload-progress {
+    width: 100%;
+}
+
+.byvano-app .byvano-upload-filename {
+    max-width: 100%;
+    overflow: hidden;
+    font-size: 13px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-upload-filename:empty {
+    display: none;
+}
+
+.byvano-file-label {
+    position: relative;
+    overflow: hidden;
+}
+
+.byvano-file-label input[type="file"] {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* Video detail dialog */
+.byvano-modal.byvano-video-modal {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 20px;
+    max-width: 760px;
+}
+
+.byvano-video-player {
+    aspect-ratio: 9 / 16;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 16px;
+    background: var(--byv-ink);
+}
+
+.byvano-video-player iframe,
+.byvano-video-player video,
+.byvano-video-player img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    object-fit: contain;
+}
+
+.byvano-video-modal-body {
+    min-width: 0;
+}
+
+.byvano-video-modal-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.byvano-app .byvano-video-modal-title {
+    margin-bottom: 4px;
+    font-size: 17px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.byvano-video-modal-body > .byvano-desc {
+    margin-bottom: 16px;
+}
+
+/* Import picker */
+.byvano-modal.byvano-picker-modal {
+    display: flex;
+    flex-direction: column;
+    max-width: 920px;
+    overflow: hidden;
+}
+
+.byvano-picker-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.byvano-picker-controls .byvano-input {
+    flex: 1 1 200px;
+    width: auto;
+}
+
+.byvano-picker-controls .byvano-select {
+    flex: 0 1 160px;
+    width: auto;
+}
+
+.byvano-picker-body {
+    flex: 1 1 auto;
+    min-height: 200px;
+    padding-right: 4px;
+    overflow-y: auto;
+}
+
+.byvano-picker-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 10px;
+}
+
+.byvano-picker-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    background: var(--byv-surface);
+    cursor: pointer;
+    transition: border-color 0.15s;
+}
+
+.byvano-picker-card:hover {
+    border-color: var(--byv-line-2);
+}
+
+.byvano-picker-card.selected {
+    border-color: var(--byv-vc);
+}
+
+.byvano-picker-card.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.byvano-picker-thumb {
+    position: relative;
+    display: block;
+    aspect-ratio: 9 / 16;
+    overflow: hidden;
+    border-radius: 9px;
+    background: var(--byv-soft);
+}
+
+.byvano-picker-thumb-ph {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    color: var(--byv-muted);
+}
+
+.byvano-picker-check {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    display: none;
+    place-items: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--byv-vc);
+    color: #fff;
+}
+
+.byvano-picker-card.selected .byvano-picker-check {
+    display: grid;
+}
+
+.byvano-picker-badge,
+.byvano-picker-dur {
+    position: absolute;
+    bottom: 6px;
+    padding: 1px 6px;
+    border-radius: var(--byv-r-pill);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.byvano-picker-badge {
+    left: 6px;
+    background: rgba(255, 255, 255, 0.95);
+    color: var(--byv-ok);
+}
+
+.byvano-picker-dur {
+    right: 6px;
+    background: rgba(17, 17, 16, 0.75);
+    color: #fff;
+}
+
+.byvano-picker-meta {
+    padding: 6px 4px;
+}
+
+.byvano-picker-vtitle {
+    overflow: hidden;
+    font-size: 12px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-picker-vdate {
+    color: var(--byv-muted);
+    font-size: 11px;
+}
+
+.byvano-picker-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid #f3f4f6;
+}
+
+.byvano-picker-footer .byvano-form-actions {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+}
+
+.byvano-picker-count {
+    color: var(--byv-muted);
+    font-size: 13px;
+}
+
+/* Tagging: videos | preview | products */
+.byvano-tagging-layout {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr) 320px;
+    gap: 16px;
+    align-items: start;
+}
+
+.byvano-tag-video-list,
+.byvano-tag-preview,
+.byvano-tag-products {
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid var(--byv-line);
+    border-radius: var(--byv-r-card);
+    background: var(--byv-surface);
+}
+
+.byvano-tag-filter-row,
+.byvano-search-mode {
+    margin-bottom: 10px;
+}
+
+.byvano-tag-video-scroll,
+.byvano-product-results {
+    max-height: 560px;
+    overflow-y: auto;
+}
+
+.byvano-tag-video-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin-bottom: 2px;
+    padding: 6px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    background: none;
+    color: var(--byv-ink);
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.byvano-tag-video-item:hover {
+    background: var(--byv-soft);
+}
+
+.byvano-tag-video-item.active {
+    border-color: var(--byv-vc);
+    background: var(--byv-vc-soft);
+}
+
+.byvano-tag-video-thumb {
+    position: relative;
+    flex-shrink: 0;
+    width: 36px;
+    height: 56px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: var(--byv-soft);
+}
+
+.byvano-tag-video-meta {
+    min-width: 0;
+}
+
+.byvano-tag-video-name {
+    overflow: hidden;
+    font-size: 13px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-tag-video-sub {
+    color: var(--byv-muted);
+    font-size: 11.5px;
+}
+
+.byvano-tag-preview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 420px;
+    background: var(--byv-soft);
+}
+
+.byvano-tag-empty-preview {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px;
+    color: var(--byv-muted);
+    text-align: center;
+}
+
+.byvano-tag-preview-video {
+    position: relative;
+    aspect-ratio: 9 / 16;
+    width: 100%;
+    max-width: 300px;
+    overflow: hidden;
+    border-radius: 16px;
+    background: var(--byv-ink);
+}
+
+.byvano-tag-overlay {
+    position: absolute;
+    left: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    max-width: calc(100% - 20px);
+    padding: 4px 6px 4px 4px;
+    border-radius: var(--byv-r-pill);
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: var(--byv-shadow-sm);
+    color: var(--byv-ink);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.byvano-tag-overlay > span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-tag-overlay-img {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.byvano-tag-overlay-remove,
+.byvano-tagged-remove {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--byv-soft);
+    color: var(--byv-ink-2);
+    cursor: pointer;
+}
+
+.byvano-tag-overlay-remove:hover,
+.byvano-tagged-remove:hover {
+    background: var(--byv-bad-soft);
+    color: var(--byv-bad);
+}
+
+.byvano-tag-search-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.byvano-tag-search-box .byvano-input {
+    flex: 1 1 auto;
+    width: auto;
+    min-width: 0;
+}
+
+.byvano-tag-search-box .byvano-btn {
+    flex-shrink: 0;
+}
+
+.byvano-tag-products .byvano-tag-search-box .byvano-btn {
+    width: 40px;
+    padding: 0;
+}
+
+.byvano-product-item,
+.byvano-catalog-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid var(--byv-line);
+}
+
+.byvano-product-item {
+    padding: 8px 6px;
+    border-radius: 0;
+    cursor: pointer;
+}
+
+.byvano-product-item:first-child,
+.byvano-catalog-row:first-child {
+    border-top: 0;
+}
+
+.byvano-product-item:hover {
+    background: var(--byv-soft);
+}
+
+.byvano-product-img {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    overflow: hidden;
+    border-radius: 9px;
+    background: var(--byv-soft);
+}
+
+.byvano-product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.byvano-product-img-placeholder {
+    display: grid;
+    place-items: center;
+    color: var(--byv-muted);
+}
+
+.byvano-product-detail {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.byvano-product-name {
+    overflow: hidden;
+    font-size: 13px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-product-price {
+    color: var(--byv-muted);
+    font-size: 12px;
+}
+
+.byvano-product-sku {
+    margin-right: 4px;
+    color: var(--byv-faint);
+}
+
+.byvano-product-action {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    background: var(--byv-soft);
+    color: var(--byv-ink-2);
+}
+
+.byvano-product-item.tagged .byvano-product-action {
+    background: var(--byv-vc-soft);
+    color: var(--byv-vc);
+}
+
+.byvano-app .byvano-load-more {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.byvano-tagged-list:not(:empty) {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--byv-line);
+}
+
+.byvano-tagged-header {
+    margin-bottom: 8px;
+    color: var(--byv-muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.byvano-tagged-chip {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+    padding: 6px 8px;
+    border: 1px solid var(--byv-line);
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+.byvano-tagged-chip img {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+    object-fit: cover;
+}
+
+.byvano-tagged-chip > span {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Products (catalogue) */
+.byvano-catalog-search {
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.byvano-catalog-search .byvano-input {
+    flex: 1 1 220px;
+    max-width: 360px;
+}
+
+.byvano-catalog-search .byvano-select {
+    flex: 0 0 auto;
+    width: 140px;
+}
+
+.byvano-catalog-row {
+    flex-wrap: wrap;
+    padding: 12px 0;
+}
+
+.byvano-catalog-main {
+    flex: 1 1 200px;
+    min-width: 0;
+}
+
+.byvano-catalog-videos {
+    overflow: hidden;
+    color: var(--byv-faint);
+    font-size: 11.5px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-catalog-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.byvano-card-list > .byvano-form-actions {
+    justify-content: center;
+    margin: 4px 0 8px;
+}
+
+.byvano-card-list > .byvano-form-actions:empty {
+    display: none;
+}
+
+/* ── 9. Widgets ────────────────────────────────────────────── */
+.byvano-widget-list {
+    margin-bottom: 16px;
+}
+
+.byvano-widget-list > .byvano-card {
+    margin-bottom: 12px;
+}
+
+.byvano-app .byvano-widget-card {
+    padding: 16px;
+}
+
+.byvano-widget-top,
+.byvano-widget-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.byvano-widget-bottom {
+    margin-top: 12px;
+}
+
+.byvano-widget-main {
+    flex: 1 1 160px;
+    min-width: 0;
+}
+
+.byvano-widget-main > b,
+.byvano-widget-main > small {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-app .byvano-widget-main > small,
+.byvano-app .byvano-widget-count {
+    color: var(--byv-muted);
+}
+
+.byvano-widget-strip {
+    display: flex;
+    flex: 1 1 140px;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+}
+
+.byvano-widget-thumb {
+    position: relative;
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 36px;
+    height: 64px;
+    overflow: hidden;
+    border-radius: 6px;
+    background: var(--byv-soft);
+}
+
+.byvano-widget-thumb-more {
+    color: var(--byv-muted);
+    font-size: 11px;
+}
+
+.byvano-widget-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.byvano-app code.byvano-widget-code {
+    display: block;
+    margin-top: 8px;
+    padding: 0;
+    overflow: hidden;
+    background: none;
+    color: var(--byv-faint);
+    font-size: 11px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Widget editor */
+.byvano-create-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 20px;
+}
+
+.byvano-widget-video-select {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+    gap: 8px;
+    max-height: 380px;
+    padding-right: 4px;
+    overflow-y: auto;
+}
+
+.byvano-widget-video-item {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: border-color 0.15s;
+}
+
+.byvano-widget-video-item:hover {
+    border-color: var(--byv-line-2);
+}
+
+.byvano-widget-video-item.selected {
+    border-color: var(--byv-vc);
+}
+
+.byvano-widget-video-thumb {
+    position: relative;
+    aspect-ratio: 9 / 16;
+    background: var(--byv-soft);
+}
+
+.byvano-widget-video-tags {
+    position: absolute;
+    bottom: 4px;
+    left: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    padding: 0 5px;
+    border-radius: var(--byv-r-pill);
+    background: rgba(255, 255, 255, 0.95);
+    color: var(--byv-vc);
+    font-size: 9px;
+    font-weight: 600;
+}
+
+.byvano-widget-video-name {
+    padding: 4px;
+    overflow: hidden;
+    font-size: 10.5px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-widget-video-check {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    display: grid;
+    place-items: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--byv-vc);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.byvano-order-list {
+    max-height: 380px;
+    overflow-y: auto;
+}
+
+.byvano-order-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+    padding: 6px 8px;
+    border: 1px solid var(--byv-line);
+    border-radius: 12px;
+}
+
+.byvano-order-pos {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--byv-vc-soft);
+    color: var(--byv-vc);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.byvano-order-name {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    font-size: 13px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Placements: location | widget | layout */
+.byvano-placement-list {
+    margin-top: 14px;
+}
+
+.byvano-placement-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-top: 1px solid var(--byv-line);
+}
+
+.byvano-placement-head {
+    padding: 0 0 8px;
+    border-top: 0;
+    color: var(--byv-muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.byvano-placement-head + .byvano-placement-row {
+    border-top: 0;
+}
+
+.byvano-placement-name {
+    font-size: 13.5px;
+    font-weight: 600;
+}
+
+/* ── 10. Analytics ─────────────────────────────────────────── */
+.byvano-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.byvano-stat-card {
+    min-width: 0;
+    padding: 14px 16px;
+    border: 1px solid var(--byv-line);
+    border-radius: var(--byv-r-card);
+    background: var(--byv-surface);
+}
+
+.byvano-card .byvano-stats-grid {
+    margin-bottom: 0;
+}
+
+.byvano-card .byvano-stat-card {
+    border: 0;
+    border-radius: 12px;
+    background: var(--byv-soft);
+}
+
+.byvano-stat-header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--byv-muted);
+}
+
+.byvano-stat-icon {
+    display: inline-flex;
+}
+
+.byvano-stat-label {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.byvano-stat-value {
+    margin-top: 2px;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.3;
+}
+
+.byvano-app .byvano-stat-card > .byvano-desc {
+    font-size: 11.5px;
+}
+
+.byvano-analytics-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 16px;
+}
+
+.byvano-chart {
+    display: flex;
+    align-items: flex-end;
+    gap: 2px;
+    height: 160px;
+}
+
+.byvano-chart-bar {
+    flex: 1 1 0;
+    min-width: 0;
+    border-radius: 3px 3px 0 0;
+    background: var(--byv-vc);
+    opacity: 0.85;
+}
+
+.byvano-chart-bar:hover {
+    opacity: 1;
+}
+
+.byvano-chart-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+    color: var(--byv-muted);
+    font-size: 11.5px;
+}
+
+.byvano-funnel-item {
+    margin-bottom: 14px;
+}
+
+.byvano-funnel-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+    font-size: 13px;
+}
+
+.byvano-funnel-val {
+    font-weight: 600;
+}
+
+.byvano-funnel-bar-fill {
+    background: var(--byv-vc);
+}
+
+.byvano-funnel-pct {
+    margin-top: 4px;
+    color: var(--byv-muted);
+    font-size: 11.5px;
+}
+
+.byvano-top-video {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-top: 1px solid var(--byv-line);
+}
+
+.byvano-top-video:first-child {
+    border-top: 0;
+}
+
+.byvano-top-rank {
+    flex-shrink: 0;
+    width: 18px;
+    color: var(--byv-muted);
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.byvano-top-thumb {
+    position: relative;
+    flex-shrink: 0;
+    width: 34px;
+    height: 46px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: var(--byv-soft);
+}
+
+.byvano-top-meta {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.byvano-top-title {
+    overflow: hidden;
+    font-size: 13px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.byvano-top-platform {
+    color: var(--byv-muted);
+    font-size: 12px;
+}
+
+.byvano-top-count {
+    flex-shrink: 0;
+    text-align: right;
+}
+
+.byvano-top-count > strong,
+.byvano-top-count > span {
+    display: block;
+}
+
+.byvano-top-count > span {
+    color: var(--byv-muted);
+    font-size: 11px;
+}
+
+/* ── 11. Settings ──────────────────────────────────────────── */
+.byvano-settings-layout {
+    display: grid;
+    grid-template-columns: 210px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.byvano-subnav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.byvano-subnav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border: 1px solid transparent;
+    border-radius: var(--byv-r-nav);
+    background: transparent;
+    color: var(--byv-ink-2);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: left;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.byvano-subnav-item:hover {
+    background: rgba(255, 255, 255, 0.6);
+}
+
+.byvano-subnav-item.active {
+    border-color: var(--byv-line);
+    background: var(--byv-surface);
+    color: var(--byv-ink);
+    font-weight: 600;
+}
+
+.byvano-settings-body {
+    min-width: 0;
+}
+
+.byvano-detail-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px 16px;
+    padding: 10px 0;
+    border-top: 1px solid var(--byv-line);
+    font-size: 13.5px;
+}
+
+.byvano-detail-row:first-child,
+.byvano-card-title + .byvano-detail-row {
+    border-top: 0;
+}
+
+.byvano-detail-row > span:first-child {
+    color: var(--byv-muted);
+}
+
+.byvano-detail-row > strong {
+    min-width: 0;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.byvano-maintenance-item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    border-top: 1px solid var(--byv-line);
+}
+
+.byvano-maintenance-item:first-child {
+    border-top: 0;
+    padding-top: 0;
+}
+
+.byvano-maintenance-item:last-child {
+    padding-bottom: 0;
+}
+
+.byvano-maintenance-item > div {
+    flex: 1 1 220px;
+    min-width: 0;
+}
+
+.byvano-maintenance-name {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.byvano-maintenance-danger .byvano-row-icon {
+    background: var(--byv-bad-soft);
+    color: var(--byv-bad);
+}
+
+.byvano-maintenance-danger .byvano-maintenance-name {
+    color: var(--byv-bad);
+}
+
+/* Billing */
+.byvano-plan-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.byvano-plan-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 16px;
+    border: 1px solid var(--byv-line);
+    border-radius: 16px;
+    background: var(--byv-surface);
+}
+
+.byvano-plan-card.current {
+    border: 2px solid var(--byv-ink);
+    padding: 15px;
+}
+
+.byvano-plan-card-name {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.byvano-app .byvano-plan-card-desc {
+    flex: 1 1 auto;
+    color: var(--byv-muted);
+    font-size: 12.5px;
+}
+
+.byvano-app a.byvano-plan-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.byvano-app a.byvano-plan-action:hover {
+    text-decoration: underline;
+}
+
+.byvano-app a.byvano-plan-action-muted {
+    color: var(--byv-muted);
+}
+
+.byvano-billing-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 16px;
+}
+
+.byvano-limit-row {
+    margin-bottom: 14px;
+}
+
+.byvano-limit-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+    font-size: 13px;
+}
+
+.byvano-limit-count {
+    color: var(--byv-muted);
+    font-weight: 600;
+}
+
+.byvano-feature-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.byvano-feature-pill {
+    padding: 3px 10px;
+    border-radius: var(--byv-r-pill);
+    background: var(--byv-soft);
+    color: var(--byv-ink-2);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.byvano-site-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 0;
+    border-top: 1px solid var(--byv-line);
+}
+
+.byvano-site-item:first-child {
+    border-top: 0;
+}
+
+.byvano-site-info {
+    min-width: 0;
+}
+
+.byvano-site-name {
+    font-size: 13.5px;
+    font-weight: 600;
+}
+
+.byvano-site-url {
+    color: var(--byv-muted);
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+/* Diagnostics */
+.byvano-diag-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 16px;
+    padding: 9px 0;
+    border-top: 1px solid var(--byv-line);
+    font-size: 13px;
+}
+
+.byvano-diag-row:first-child {
+    border-top: 0;
+}
+
+.byvano-diag-label {
+    color: var(--byv-muted);
+}
+
+.byvano-diag-value {
+    min-width: 0;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+.byvano-log-list {
+    max-height: 360px;
+    margin-top: 12px;
+    padding: 4px 12px;
+    overflow-y: auto;
+    border-radius: 12px;
+    background: var(--byv-soft);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11.5px;
+}
+
+.byvano-log-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 10px;
+    padding: 6px 0;
+    border-top: 1px solid var(--byv-line-2);
+}
+
+.byvano-log-row:first-child {
+    border-top: 0;
+}
+
+.byvano-log-time {
+    color: var(--byv-muted);
+}
+
+.byvano-log-level {
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.byvano-log-error .byvano-log-level { color: var(--byv-bad); }
+.byvano-log-warning .byvano-log-level { color: var(--byv-warn); }
+
+.byvano-log-msg {
+    flex: 1 1 240px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.byvano-log-ctx {
+    color: var(--byv-muted);
+}
+
+/* Help + demo */
+.byvano-features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.byvano-feature-card {
+    display: block;
+    padding: 16px;
+    border: 1px solid var(--byv-line);
+    border-radius: var(--byv-r-card);
+    background: var(--byv-surface);
+    text-decoration: none;
+}
+
+.byvano-feature-card .byvano-row-icon {
+    margin-bottom: 10px;
+}
+
+.byvano-app .byvano-feature-card h3 {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.byvano-app .byvano-feature-card p {
+    margin-top: 2px;
+    color: var(--byv-muted);
+    font-size: 12.5px;
+}
+
+.byvano-app a.byvano-feature-link {
+    transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.byvano-app a.byvano-feature-link:hover {
+    box-shadow: var(--byv-shadow-md);
+    transform: translateY(-2px);
+}
+
+.byvano-app ul.byvano-help-list {
+    margin: 8px 0;
+    padding-left: 18px;
+    list-style: disc;
+    color: var(--byv-ink-2);
+    font-size: 13.5px;
+}
+
+.byvano-help-list li {
+    margin-bottom: 8px;
+}
+
+.byvano-demo-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 20px;
+    align-items: center;
+}
+
+.byvano-demo-link {
+    display: block;
+}
+
+.byvano-demo-preview {
+    position: relative;
+    min-height: 160px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: var(--byv-soft);
+}
+
+.byvano-demo-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.byvano-demo-play-overlay {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(17, 17, 16, 0.18);
+}
+
+.byvano-demo-play-btn {
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--byv-surface);
+    box-shadow: var(--byv-shadow-md);
+    color: var(--byv-vc);
+}
+
+.byvano-app .byvano-demo-info h2 {
+    margin-bottom: 6px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.byvano-demo-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+/* ── 12. Responsive ────────────────────────────────────────── */
+
+/* Narrower content: three-column layouts fold. */
+@media (max-width: 1400px) {
+    .byvano-quick-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .byvano-tagging-layout {
+        grid-template-columns: 230px minmax(0, 1fr);
+    }
+
+    .byvano-tag-products {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Below ~960px of content width (the wp-admin menu takes 160px): the sidebar
+   becomes a wrapping row of nav pills above the content. */
+@media (max-width: 1120px) {
+    .byvano-shell {
+        display: block;
+        min-height: 0;
+    }
+
+    .byvano-sidebar {
+        position: static;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 12px;
+        width: auto;
+        height: auto;
+        padding: 12px 16px;
+        border-right: 0;
+        border-bottom: 1px solid var(--byv-line);
+    }
+
+    .byvano-brand {
+        padding: 0;
+    }
+
+    .byvano-ws-chip {
+        max-width: 260px;
+        margin: 0;
+    }
+
+    .byvano-nav {
+        display: flex;
+        flex: 1 1 100%;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 4px 12px;
+        padding: 0;
+        overflow: visible;
+    }
+
+    .byvano-nav-group {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 2px;
+        min-width: 0;
+    }
+
+    .byvano-nav-label {
+        padding: 0 4px 0 0;
+    }
+
+    .byvano-tab {
+        width: auto;
+        margin: 0;
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+
+    .byvano-tab-label {
+        flex: 0 1 auto;
+    }
+
+    .byvano-side-foot {
+        display: flex;
+        flex: 1 1 100%;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 0 0;
+    }
+
+    .byvano-side-user {
+        min-width: 0;
+        margin-left: auto;
+        padding: 0;
+    }
+
+    .byvano-side-avatar {
+        width: 26px;
+        height: 26px;
+        font-size: 12px;
+    }
+
+    .byvano-topbar {
+        position: static;
+        height: 56px;
+        padding: 0 16px;
+    }
+
+    .byvano-main {
+        padding: 20px 16px;
+    }
+
+    .byvano-sum-grid,
+    .byvano-home-grid,
+    .byvano-analytics-grid,
+    .byvano-billing-grid,
+    .byvano-create-grid,
+    .byvano-demo-hero {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .byvano-settings-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .byvano-subnav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+/* wp-admin's mobile breakpoint. */
+@media (max-width: 782px) {
+    .byvano-app {
+        --byv-adminbar: 46px;
+        margin-inline-start: -10px;
+    }
+
+    .byvano-main {
+        padding: 16px 12px;
+    }
+
+    .byvano-sidebar,
+    .byvano-topbar {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .byvano-page-heading,
+    .byvano-app h1.byvano-page-heading {
+        font-size: 22px;
+    }
+
+    .byvano-topbar-cta > span {
+        display: none;
+    }
+
+    .byvano-app .byvano-topbar-cta {
+        padding: 0 12px;
+    }
+
+    .byvano-side-user-mail {
+        display: none;
+    }
+
+    .byvano-quick-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .byvano-mini-grid {
+        gap: 6px;
+    }
+
+    .byvano-mini {
+        padding: 8px;
+    }
+
+    .byvano-form-row,
+    .byvano-tagging-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .byvano-tag-preview {
+        min-height: 0;
+    }
+
+    .byvano-acct-grid,
+    .byvano-net-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+
+    .byvano-video-grid {
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        gap: 12px;
+    }
+
+    .byvano-modal-overlay {
+        align-items: flex-end;
+        padding: 0;
+    }
+
+    .byvano-modal,
+    .byvano-modal.byvano-video-modal,
+    .byvano-modal.byvano-picker-modal {
+        max-width: none;
+        max-height: 92vh;
+        border-radius: 16px 16px 0 0;
+    }
+
+    .byvano-modal.byvano-video-modal {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .byvano-video-player {
+        max-width: 220px;
+        margin: 0 auto;
+    }
+
+    .byvano-placement-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 6px;
+    }
+
+    .byvano-placement-head {
+        display: none;
+    }
+
+    .byvano-placement-head + .byvano-placement-row {
+        padding-top: 0;
+    }
+
+    .byvano-toasts {
+        right: 12px;
+        bottom: 12px;
+    }
+
+    /* wp-admin enlarges form controls here; keep the kit's sizes. */
+    .byvano-app .byvano-input,
+    .byvano-app .byvano-select {
+        min-height: 40px;
+        font-size: 16px;
+    }
+}
+
+/* ── 13. Added in 2.6.0 ────────────────────────────────────── */
+
+.byvano-app .byvano-menu-btn {
+    display: none;
+}
+
+.byvano-app .byvano-who-sc {
+    color: var(--byv-sc-ink);
+}
+
+.byvano-app :focus-visible {
+    outline: 2px solid var(--byv-sc);
+    outline-offset: 2px;
+}
+
+@media (max-width: 1120px) {
+    .byvano-app .byvano-menu-btn {
+        display: inline-flex;
+    }
+
+    .byvano-shell:not(.byvano-menu-open) .byvano-nav,
+    .byvano-shell:not(.byvano-menu-open) .byvano-side-foot {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .byvano-app *,
+    .byvano-app *::before,
+    .byvano-app *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

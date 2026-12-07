@@ -1,0 +1,60 @@
+Byvano for WooCommerce: older versions
+
+Newer versions are in readme.txt.
+
+= 2.4.0 =
+* Fixed: Connecting a social account left the plugin showing "not connected" — the sign-in pop-up said connected but closing it changed nothing. The plugin now watches for the account landing, closes the pop-up itself and refreshes straight away.
+* Fixed: Product tagging showed no products until you typed a search. The WooCommerce catalogue now loads as soon as the tab opens, with By title / By SKU search and Load more.
+* Fixed: Uploaded videos and thumbnails never loaded in the admin or on the storefront. Byvano returns media as a site-relative path, which resolved against the shop's own domain instead of byvano.com.
+* Fixed: Videos with no thumbnail now show the video's own first frame instead of a blank placeholder.
+* Fixed: Direct upload is now a two-step dialog with a real progress bar, a working Cancel that aborts the transfer, and a plan-limit notice shown before you pick a file rather than after the upload finishes.
+* Fixed: The import menu now disables platforms that are not connected, instead of opening an empty picker.
+* Added: Overview rebuilt to match the Byvano dashboard — connected accounts, total videos, products tagged and active widgets, a plan-limit banner, and a quick-start grid with progress.
+* Added: Videos tab matches the dashboard — per-platform counts, draft/published badges, and a detail dialog that really plays YouTube, Instagram and uploaded videos.
+* Added: Widgets tab matches the dashboard — widget type cards with descriptions, all four placements, expandable details with a video strip, Copy ID and Copy shortcode, and an in-plugin delete confirmation.
+* Added: Billing tab now shows the full plan line-up with the current plan highlighted and Stripe upgrade links, alongside subscription status and usage limits.
+* Added: Analytics tab matches the dashboard — views over time, conversion funnel and top videos, with the same empty states rather than invented numbers.
+* Changed: Confirmation dialogs for disconnecting an account and deleting a widget are now in-plugin, so they match the rest of the interface.
+
+= 2.3.0 =
+* Fixed: Direct video upload always failed with "Invalid upload" — the file was checked with is_uploaded_file() after WordPress had already moved it, so the check could never pass
+* Fixed: Analytics showed 0 tag clicks, 0 add-to-cart and 0% click rate because the admin screen read field names the API does not return
+* Fixed: The "Views over time" chart drew random bars when no data was available; it is now a real engagement breakdown built from actual event counts
+* Fixed: TikTok could not be connected on the Connect tab even though import and the API already supported it
+* Fixed: Product prices were formatted as US dollars regardless of the store currency
+* Fixed: Deleting a widget left it selected as a placement, so the storefront kept requesting a widget that no longer existed
+* Fixed: A saved widget placement was never preselected in the Widgets tab — the dropdown always read "None", so pressing Save placements silently cleared the placement
+* Security: The API key is no longer printed into the admin page or placed in a browser URL — social sign-in links are now created server side
+* Added: Settings tab with environment, API URL, cache lifetime, debug mode, disconnect and reset
+* Added: Diagnostics tab with an API connectivity test, latency, system report and an activity log that never records secrets
+* Added: Help tab with documentation, FAQ, support, shortcode reference and troubleshooting
+* Added: Account panel showing your Byvano profile, plan, masked API key and last sync time
+* Added: Floating and inline widget layouts, matching the Byvano web dashboard
+* Added: Response caching with a Clear cache action, so switching tabs no longer re-fetches everything
+* Added: The plugin is now fully translation ready, including the admin JavaScript strings
+* Added: uninstall.php that cleans options and cached data on every site of a multisite network
+* Updated: Bundled storefront script refreshed — adds view, play and tag-click tracking, floating and inline layouts, and a scrollable product list in the video modal
+* Updated: Tested up to WordPress 7.0 and WooCommerce 10.9
+
+= 2.2.0 =
+* Added: Choose which social videos to import — a picker with thumbnails, titles, publish dates, search, sort, and select-all instead of auto-importing the latest videos
+* Added: Plan-limit aware selection — you can only select up to your plan's remaining video slots, enforced on the server too
+* Added: TikTok added to Import from… and video filters
+
+= 2.1.0 =
+* Added: Billing & Plan page showing current plan, subscription status, renewal/expiry date, current limits, plan features, and connected sites
+* Added: Live plan sync — the plan shown in the header and Billing page reflects your current Byvano plan
+* Updated: Support contact email is now contact@byvano.com
+* Updated: Free plan documented correctly as 5 videos / 1 social account
+
+= 2.0.0 =
+* Added: capability checks on all AJAX handlers
+* Added: register_uninstall_hook for proper cleanup on uninstall
+* Fixed: esc_url() applied on admin_url() output
+* Fixed: Tested up to version corrected to 6.7
+* Updated: Author changed to Seztech
+* Updated: External Services disclosure added to readme
+
+= 1.0.0 =
+* Initial release
+* API key connection to Byvano platform
